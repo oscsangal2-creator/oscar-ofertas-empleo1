@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-28T15:20:48.835Z",
-  "totalOfertas": 55,
+  "actualizado": "2026-11-28T19:34:46.911Z",
+  "totalOfertas": 54,
   "categorias": [
     {
       "id": 1,
@@ -91,12 +91,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
-      "company": "Nutreco",
+      "title": "Demand Analyst",
+      "company": "Mondelēz International",
       "location": "Madrid",
-      "created": "2026-11-28T00:00:00.0000000",
-      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
-      "url": "https://es.jooble.org/jdp/6546706639372644738",
+      "created": "2026-11-25T00:00:00.0000000",
+      "description": "&nbsp;...Make It Possible. We are looking for an experienced Demand Planner to join our Iberia Demand Planning & Forecasting team, based in Madrid, Spain. This is a...&nbsp;&nbsp;...will also: \r\n Own the short‑term and l…",
+      "url": "https://es.jooble.org/jdp/-1998445769800700304",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -104,12 +104,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Demand Analyst",
-      "company": "Mondelēz International",
+      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
+      "company": "Nutreco",
       "location": "Madrid",
-      "created": "2026-11-25T00:00:00.0000000",
-      "description": "&nbsp;...Make It Possible. We are looking for an experienced Demand Planner to join our Iberia Demand Planning & Forecasting team, based in Madrid, Spain. This is a...&nbsp;&nbsp;...will also: \r\n Own the short‑term and l…",
-      "url": "https://es.jooble.org/jdp/-1998445769800700304",
+      "created": "2026-11-28T00:00:00.0000000",
+      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
+      "url": "https://es.jooble.org/jdp/6546706639372644738",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -221,19 +221,6 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Supply Chain Quality Manager M/F Microwave Instruments for SpS",
-      "company": "Airbus",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;...Job Description: An opportunity for an Supply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth...&nbsp;&nbsp;...activities and contract management and as amba…",
-      "url": "https://es.jooble.org/jdp/-5750512355966033098",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
-      "fuente": "Jooble",
       "title": "Supply Chain Optimization Manager",
       "company": "CHEP Espana SA",
       "location": "Madrid",
@@ -253,6 +240,19 @@
       "created": "2026-11-27T00:00:00.0000000",
       "description": "&nbsp;...Introduction \r\n Job Description: Introduction An opportunity for a Supply Chain and Quality Manager has arisen within Airbus Operations, Getafe (Madrid)....&nbsp;&nbsp;...team. The department is in charge of dri…",
       "url": "https://es.jooble.org/jdp/-5948492467239866274",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 2,
+      "catName": "Supply Chain Manager",
+      "fuente": "Jooble",
+      "title": "Supply Chain Quality Manager M/F Microwave Instruments for SpS",
+      "company": "Airbus",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-11-27T00:00:00.0000000",
+      "description": "&nbsp;...Job Description: An opportunity for an Supply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth...&nbsp;&nbsp;...activities and contract management and as amba…",
+      "url": "https://es.jooble.org/jdp/-5750512355966033098",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -448,19 +448,6 @@
       "created": "2026-11-27T00:00:00.0000000",
       "description": "&nbsp;...soluciones para lograr un futuro sostenible. ACCIONA, en su linea de Negocio de Construcción, precisa la incorporación de un/una Responsable de Compras - Control Proyecto en Madrid.\n Descripción del puesto  Misi…",
       "url": "https://es.jooble.org/jdp/7306089415419853671",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 7,
-      "catName": "Responsable de Compras",
-      "fuente": "Jooble",
-      "title": "Jefe/a | responsable compras con inglés",
-      "company": "Doméstiko.com",
-      "location": "Fuenlabrada, Comunidad de Madrid",
-      "created": "2026-09-14T13:47:41.9000000",
-      "description": "En Fuenlabrada, Madrid, se busca una persona para liderar el área de compras en una empresa del sector de ventas al por mayor. Entre las labores principales, se incluye analizar las necesidades del negocio, elaborar plan…",
-      "url": "https://es.jooble.org/jdp/-2620843643228257898",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -858,7 +845,7 @@
       "status": 200,
       "count": 266,
       "crudos": 30,
-      "returned": 5
+      "returned": 4
     },
     {
       "id": 14,
