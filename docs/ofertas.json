@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T18:54:34.972Z",
-  "totalOfertas": 46,
+  "actualizado": "2026-12-01T01:09:13.168Z",
+  "totalOfertas": 43,
   "categorias": [
     {
       "id": 1,
@@ -104,12 +104,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
-      "company": "Nutreco",
+      "title": "Demand Analyst",
+      "company": "Mondelēz International",
       "location": "Madrid",
-      "created": "2026-11-28T00:00:00.0000000",
-      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
-      "url": "https://es.jooble.org/jdp/6546706639372644738",
+      "created": "2026-11-30T00:00:00.0000000",
+      "description": "&nbsp;...Make It Possible. We are looking for an experienced Demand Planner to join our Iberia Demand Planning & Forecasting team, based in Madrid, Spain. This is a...&nbsp;&nbsp;...will also: \r\n Own the short‑term and l…",
+      "url": "https://es.jooble.org/jdp/-1998445769800700304",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -117,12 +117,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Demand Analyst",
-      "company": "Mondelēz International",
+      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
+      "company": "Nutreco",
       "location": "Madrid",
-      "created": "2026-11-30T00:00:00.0000000",
-      "description": "&nbsp;...Make It Possible. We are looking for an experienced Demand Planner to join our Iberia Demand Planning & Forecasting team, based in Madrid, Spain. This is a...&nbsp;&nbsp;...will also: \r\n Own the short‑term and l…",
-      "url": "https://es.jooble.org/jdp/-1998445769800700304",
+      "created": "2026-11-28T00:00:00.0000000",
+      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
+      "url": "https://es.jooble.org/jdp/6546706639372644738",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -182,12 +182,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Supply Chain Quality Manager M/F Microwave Instruments for SpS",
-      "company": "Airbus",
+      "title": "SCQM - Supply Chain and Quality Manager - Aerostructures Doors",
+      "company": "2916 Airbus Operations SL",
       "location": "Getafe, Comunidad de Madrid",
       "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;...Job Description: An opportunity for an Supply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth...&nbsp;&nbsp;...activities and contract management and as amba…",
-      "url": "https://es.jooble.org/jdp/-5750512355966033098",
+      "description": "&nbsp;...Introduction \r\n Job Description: Introduction An opportunity for a Supply Chain and Quality Manager has arisen within Airbus Operations, Getafe (Madrid)....&nbsp;&nbsp;...team. The department is in charge of dri…",
+      "url": "https://es.jooble.org/jdp/-5948492467239866274",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -195,12 +195,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "SCQM - Supply Chain and Quality Manager - Aerostructures Doors",
-      "company": "2916 Airbus Operations SL",
+      "title": "Supply Chain Quality Manager M/F Microwave Instruments for SpS",
+      "company": "Airbus",
       "location": "Getafe, Comunidad de Madrid",
       "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;...Introduction \r\n Job Description: Introduction An opportunity for a Supply Chain and Quality Manager has arisen within Airbus Operations, Getafe (Madrid)....&nbsp;&nbsp;...team. The department is in charge of dri…",
-      "url": "https://es.jooble.org/jdp/-5948492467239866274",
+      "description": "&nbsp;...Job Description: An opportunity for an Supply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth...&nbsp;&nbsp;...activities and contract management and as amba…",
+      "url": "https://es.jooble.org/jdp/-5750512355966033098",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -454,19 +454,6 @@
     {
       "cat": 21,
       "catName": "Demand Planner",
-      "fuente": "Adzuna",
-      "title": "Demand Planner Manager Pinto",
-      "company": "Alstom",
-      "location": "Madrid",
-      "created": "2026-11-20T05:12:17Z",
-      "description": "At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams, to turnkey systems, services, infrastructure, signalling and digital mobility, we offer our diverse…",
-      "url": "https://www.adzuna.es/details/5972417006?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 21,
-      "catName": "Demand Planner",
       "fuente": "Jooble",
       "title": "Demand Planner",
       "company": "Burger King",
@@ -584,32 +571,6 @@
     {
       "cat": 23,
       "catName": "Supply Chain Specialist",
-      "fuente": "Adzuna",
-      "title": "Supply Chain Specialist",
-      "company": "Boeing",
-      "location": "Madrid",
-      "created": "2026-11-20T05:10:09Z",
-      "description": "Supply Chain Specialist Company: Boeing Aerospace Spain, SL Boeing's Component Services Program (CSP) team is seeking a highly motivated, creative and customer focused individual to support our Off-Platform CSP customer …",
-      "url": "https://www.adzuna.es/details/5972401782?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
-      "title": "D&A Supply Chain Data & Planning Specialist",
-      "company": "ALK-Abelló A/S",
-      "location": "Madrid",
-      "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló A/S is seeking a D&A Process Specialist – Supply Chain Data & Planning to join Global IT, based in Madrid. You will design and support planning data products in SAP Datasphere and enable data flows fr…",
-      "url": "https://es.jooble.org/jdp/-4206520652454925922",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
       "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
       "company": "ALK-Abelló Nordic",
@@ -634,15 +595,15 @@
       "salaryMax": null
     },
     {
-      "cat": 24,
-      "catName": "Especialista Supply Chain",
-      "fuente": "Adzuna",
-      "title": "Especialista Tecnico Supply Chain",
-      "company": "Rovi",
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
+      "title": "D&A Supply Chain Data & Planning Specialist",
+      "company": "ALK-Abelló A/S",
       "location": "Madrid",
-      "created": "2026-11-20T05:07:07Z",
-      "description": "What do we do? We are a Spanish pharmaceutical company engaged in the research and development, manufacturing and marketing of small molecules and biological medical products. We likewise use our sales channels to market…",
-      "url": "https://www.adzuna.es/details/5972384003?utm_medium=api&utm_source=3c972d9b",
+      "created": "2026-11-27T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló A/S is seeking a D&A Process Specialist – Supply Chain Data & Planning to join Global IT, based in Madrid. You will design and support planning data products in SAP Datasphere and enable data flows fr…",
+      "url": "https://es.jooble.org/jdp/-4206520652454925922",
       "salaryMin": null,
       "salaryMax": null
     }
@@ -654,7 +615,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 45,
+      "count": 26,
       "returned": 2
     },
     {
@@ -663,7 +624,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 2825,
+      "count": 2803,
       "crudos": 30,
       "returned": 6
     },
@@ -673,7 +634,7 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 27,
+      "count": 23,
       "returned": 2
     },
     {
@@ -682,7 +643,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 227,
+      "count": 212,
       "crudos": 30,
       "returned": 6
     },
@@ -690,143 +651,143 @@
       "id": 3,
       "name": "Responsable de Logística",
       "what": "responsable logistica",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 8,
-      "returned": 0
-    },
-    {
-      "id": 3,
-      "name": "Responsable de Logística",
-      "what": "responsable logistica",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 1206,
-      "crudos": 30,
-      "returned": 4
-    },
-    {
-      "id": 5,
-      "name": "Supply Chain Coordinator",
-      "what": "supply chain coordinator",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 0,
-      "returned": 0
-    },
-    {
-      "id": 5,
-      "name": "Supply Chain Coordinator",
-      "what": "supply chain coordinator",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 227,
-      "crudos": 30,
-      "returned": 0
-    },
-    {
-      "id": 7,
-      "name": "Responsable de Compras",
-      "what": "responsable compras",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 11,
-      "returned": 2
-    },
-    {
-      "id": 7,
-      "name": "Responsable de Compras",
-      "what": "responsable compras",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 227,
-      "crudos": 30,
-      "returned": 2
-    },
-    {
-      "id": 14,
-      "name": "Inventory Planning Specialist",
-      "what": "inventory planner",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 0,
-      "returned": 0
-    },
-    {
-      "id": 14,
-      "name": "Inventory Planning Specialist",
-      "what": "inventory planner",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 148,
-      "crudos": 30,
-      "returned": 2
-    },
-    {
-      "id": 20,
-      "name": "Data Analyst Supply Chain",
-      "what": "data analyst supply chain",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 0,
-      "returned": 0
-    },
-    {
-      "id": 20,
-      "name": "Data Analyst Supply Chain",
-      "what": "data analyst supply chain",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 259,
-      "crudos": 30,
-      "returned": 3
-    },
-    {
-      "id": 21,
-      "name": "Demand Planner",
-      "what": "demand planner",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 7,
-      "returned": 3
-    },
-    {
-      "id": 21,
-      "name": "Demand Planner",
-      "what": "demand planner",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 211,
-      "crudos": 30,
-      "returned": 4
-    },
-    {
-      "id": 22,
-      "name": "Planificador de Demanda",
-      "what": "planificador de demanda",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 7,
-      "returned": 0
-    },
-    {
-      "id": 22,
-      "name": "Planificador de Demanda",
-      "what": "planificador de demanda",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 148,
-      "crudos": 30,
-      "returned": 2
-    },
-    {
-      "id": 23,
-      "name": "Supply Chain Specialist",
-      "what": "supply chain specialist",
       "fuente": "Adzuna",
       "status": 200,
       "count": 5,
-      "returned": 5
+      "returned": 0
+    },
+    {
+      "id": 3,
+      "name": "Responsable de Logística",
+      "what": "responsable logistica",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 923,
+      "crudos": 30,
+      "returned": 4
+    },
+    {
+      "id": 5,
+      "name": "Supply Chain Coordinator",
+      "what": "supply chain coordinator",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 0,
+      "returned": 0
+    },
+    {
+      "id": 5,
+      "name": "Supply Chain Coordinator",
+      "what": "supply chain coordinator",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 212,
+      "crudos": 30,
+      "returned": 0
+    },
+    {
+      "id": 7,
+      "name": "Responsable de Compras",
+      "what": "responsable compras",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 8,
+      "returned": 2
+    },
+    {
+      "id": 7,
+      "name": "Responsable de Compras",
+      "what": "responsable compras",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 212,
+      "crudos": 30,
+      "returned": 2
+    },
+    {
+      "id": 14,
+      "name": "Inventory Planning Specialist",
+      "what": "inventory planner",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 0,
+      "returned": 0
+    },
+    {
+      "id": 14,
+      "name": "Inventory Planning Specialist",
+      "what": "inventory planner",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 142,
+      "crudos": 30,
+      "returned": 2
+    },
+    {
+      "id": 20,
+      "name": "Data Analyst Supply Chain",
+      "what": "data analyst supply chain",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 0,
+      "returned": 0
+    },
+    {
+      "id": 20,
+      "name": "Data Analyst Supply Chain",
+      "what": "data analyst supply chain",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 245,
+      "crudos": 30,
+      "returned": 3
+    },
+    {
+      "id": 21,
+      "name": "Demand Planner",
+      "what": "demand planner",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 4,
+      "returned": 2
+    },
+    {
+      "id": 21,
+      "name": "Demand Planner",
+      "what": "demand planner",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 206,
+      "crudos": 30,
+      "returned": 4
+    },
+    {
+      "id": 22,
+      "name": "Planificador de Demanda",
+      "what": "planificador de demanda",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 4,
+      "returned": 0
+    },
+    {
+      "id": 22,
+      "name": "Planificador de Demanda",
+      "what": "planificador de demanda",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 142,
+      "crudos": 30,
+      "returned": 2
+    },
+    {
+      "id": 23,
+      "name": "Supply Chain Specialist",
+      "what": "supply chain specialist",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 4,
+      "returned": 4
     },
     {
       "id": 23,
@@ -834,7 +795,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 180,
+      "count": 176,
       "crudos": 30,
       "returned": 3
     },
@@ -844,8 +805,8 @@
       "what": "especialista supply chain",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 3,
-      "returned": 1
+      "count": 1,
+      "returned": 0
     },
     {
       "id": 24,
@@ -853,7 +814,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 589,
+      "count": 520,
       "crudos": 30,
       "returned": 0
     }
