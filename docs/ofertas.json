@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01T08:18:35.027Z",
-  "totalOfertas": 40,
+  "actualizado": "2026-12-02T01:54:37.788Z",
+  "totalOfertas": 37,
   "categorias": [
     {
       "id": 1,
@@ -65,12 +65,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Hybrid S&OP & Demand Planning Manager (Madrid)",
-      "company": "Imperial Brands",
+      "title": "Demand Planning Lead — Forecasting & Supply Alignment",
+      "company": "PERNOD RICARD ESPAÑA",
       "location": "Madrid",
-      "created": "2026-12-01T00:00:00.0000000",
-      "description": "&nbsp;...Imperial Brands in Madrid seeks a Sales & Operations Planning Manager to drive accurate demand forecasts, ensure stock availability, and support sales growth. You will lead the regional monthly forecast and IBP …",
-      "url": "https://es.jooble.org/jdp/-1997849704390414994",
+      "created": "2026-11-30T00:00:00.0000000",
+      "description": "&nbsp;...Pernod Ricard España busca un profesional de planificación de la demanda para desarrollar, implementar y controlar la política de previsiones comerciales. Liderarás el proceso de forecast, colaborarás con Comerc…",
+      "url": "https://es.jooble.org/jdp/7455498264825820885",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -78,12 +78,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Demand Planning Lead — Forecasting & Supply Alignment",
-      "company": "PERNOD RICARD ESPAÑA",
+      "title": "Hybrid S&OP & Demand Planning Manager (Madrid)",
+      "company": "Imperial Brands",
       "location": "Madrid",
-      "created": "2026-11-30T00:00:00.0000000",
-      "description": "&nbsp;...Pernod Ricard España busca un profesional de planificación de la demanda para desarrollar, implementar y controlar la política de previsiones comerciales. Liderarás el proceso de forecast, colaborarás con Comerc…",
-      "url": "https://es.jooble.org/jdp/7455498264825820885",
+      "created": "2026-12-01T00:00:00.0000000",
+      "description": "&nbsp;...Imperial Brands in Madrid seeks a Sales & Operations Planning Manager to drive accurate demand forecasts, ensure stock availability, and support sales growth. You will lead the regional monthly forecast and IBP …",
+      "url": "https://es.jooble.org/jdp/-1997849704390414994",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -149,32 +149,6 @@
       "created": "2026-12-01T02:25:09Z",
       "description": "Job DescriptionAn opportunity for anSupply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth Observation & Science and Space Exploration programmeshas arisen withinAirb…",
       "url": "https://www.adzuna.es/details/5983730436?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
-      "fuente": "Adzuna",
-      "title": "Supply Chain Quality Manager",
-      "company": "Airbus",
-      "location": "Madrid",
-      "created": "2026-11-29T02:24:37Z",
-      "description": "Job DescriptionThe candidate will be part of Supply Chain Quality Management team inside Procurement and Supply Chain department in Airbus CRISA (Airbus Defense & Space) in Tres Cantos (Madrid area) working on the differ…",
-      "url": "https://www.adzuna.es/details/5982207224?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
-      "fuente": "Adzuna",
-      "title": "Scqm - Supply Chain And Quality Manager - Aerostructures Doors",
-      "company": "Bright Horizons",
-      "location": "Madrid",
-      "created": "2026-11-29T02:24:33Z",
-      "description": "Job Description:An opportunity for an Supply Chain and Quality Manager to procure satellite payload equipment for our Telecoms & Navigation, Earth Observation & Science and Space Exploration programmes has arisen within …",
-      "url": "https://www.adzuna.es/details/5982206796?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -361,15 +335,15 @@
       "salaryMax": null
     },
     {
-      "cat": 7,
-      "catName": "Responsable de Compras",
+      "cat": 14,
+      "catName": "Inventory Planning Specialist",
       "fuente": "Jooble",
-      "title": "Responsable de compras y producto",
-      "company": "🌐Create",
-      "location": "Madrid",
-      "created": "2026-11-06T19:10:43.1953451+00:00",
-      "description": "En CREATE buscamos un/a Responsable de compras y producto para incorporarse a nuestro equipo en las oficinas de Madrid. En este rol, te encargarás de dirigir la estrategia de compras y producto desarrollando el portfolio…",
-      "url": "https://es.jooble.org/jdp/-1323603235051801236",
+      "title": "MRP Planner",
+      "company": "Beiersdorf Manufacturing Tres Cantos, S.L.",
+      "location": "Tres Cantos, Comunidad de Madrid",
+      "created": "2026-11-27T00:00:00.0000000",
+      "description": "&nbsp;.... \r\n Manage supplier performance and supply risks. \r\n Optimize inventory levels.Build and maintain short-term production schedules. \r\n Create...&nbsp;&nbsp;...Manufacturing Tres Cantos (BMTC), we are looking for…",
+      "url": "https://es.jooble.org/jdp/-7414631053574139150",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -383,19 +357,6 @@
       "created": "2026-12-01T00:00:00.0000000",
       "description": "&nbsp;...components and finished products necessary to establish sequence and lead time of each production operation and satisfy the demand, inventory and service levels of the customers while complying with and executin…",
       "url": "https://es.jooble.org/jdp/-6384271023708330455",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 14,
-      "catName": "Inventory Planning Specialist",
-      "fuente": "Jooble",
-      "title": "MRP Planner",
-      "company": "Beiersdorf Manufacturing Tres Cantos, S.L.",
-      "location": "Tres Cantos, Comunidad de Madrid",
-      "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;.... \r\n Manage supplier performance and supply risks. \r\n Optimize inventory levels.Build and maintain short-term production schedules. \r\n Create...&nbsp;&nbsp;...Manufacturing Tres Cantos (BMTC), we are looking for…",
-      "url": "https://es.jooble.org/jdp/-7414631053574139150",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -455,12 +416,12 @@
       "cat": 21,
       "catName": "Demand Planner",
       "fuente": "Jooble",
-      "title": "IBP Demand Planner — Iberia, Transforming Forecasts",
-      "company": "Mondelēz International",
-      "location": "Madrid",
-      "created": "2026-11-30T00:00:00.0000000",
-      "description": "&nbsp;...Mondelēz International in Madrid seeks an experienced Demand Planner to own the 0–24 month IBP demand forecast by brand and SKU. You will coordinate with sales, marketing, and cross-functional partners to build …",
-      "url": "https://es.jooble.org/jdp/3640217717209038659",
+      "title": "Demand Planner",
+      "company": "Burger King",
+      "location": "Pozuelo de Alarcón, Comunidad de Madrid",
+      "created": "2026-12-01T00:00:00.0000000",
+      "description": " Si eres una persona analítica y con ganas de aprender y trabajar en un entorno dinámico, ¡esta es la oportunidad que estabas esperando! Buscamos a un nuevo/a compañero/a para sumarse a nuestro equipo de logística. \r\n La…",
+      "url": "https://es.jooble.org/jdp/8522440385314168375",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -468,12 +429,12 @@
       "cat": 21,
       "catName": "Demand Planner",
       "fuente": "Jooble",
-      "title": "Demand Planner",
-      "company": "Burger King",
-      "location": "Pozuelo de Alarcón, Comunidad de Madrid",
-      "created": "2026-12-01T00:00:00.0000000",
-      "description": " Si eres una persona analítica y con ganas de aprender y trabajar en un entorno dinámico, ¡esta es la oportunidad que estabas esperando! Buscamos a un nuevo/a compañero/a para sumarse a nuestro equipo de logística. \r\n La…",
-      "url": "https://es.jooble.org/jdp/8522440385314168375",
+      "title": "IBP Demand Planner — Iberia, Transforming Forecasts",
+      "company": "Mondelēz International",
+      "location": "Madrid",
+      "created": "2026-11-30T00:00:00.0000000",
+      "description": "&nbsp;...Mondelēz International in Madrid seeks an experienced Demand Planner to own the 0–24 month IBP demand forecast by brand and SKU. You will coordinate with sales, marketing, and cross-functional partners to build …",
+      "url": "https://es.jooble.org/jdp/3640217717209038659",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -533,19 +494,6 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló, A/S",
-      "location": "Madrid",
-      "created": "2026-12-01T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
-      "url": "https://es.jooble.org/jdp/7852296614025497707",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
       "title": "D&A Supply Chain Data & Planning Specialist",
       "company": "ALK-Abelló A/S",
       "location": "Madrid",
@@ -567,6 +515,19 @@
       "url": "https://es.jooble.org/jdp/4309246232597995351",
       "salaryMin": null,
       "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
+      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
+      "company": "ALK-Abelló, A/S",
+      "location": "Madrid",
+      "created": "2026-12-01T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
+      "url": "https://es.jooble.org/jdp/7852296614025497707",
+      "salaryMin": null,
+      "salaryMax": null
     }
   ],
   "debug": [
@@ -576,7 +537,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 16,
+      "count": 13,
       "returned": 1
     },
     {
@@ -585,7 +546,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3032,
+      "count": 2983,
       "crudos": 30,
       "returned": 6
     },
@@ -595,8 +556,8 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 6,
-      "returned": 3
+      "count": 1,
+      "returned": 1
     },
     {
       "id": 2,
@@ -614,7 +575,7 @@
       "what": "responsable logistica",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
+      "count": 2,
       "returned": 0
     },
     {
@@ -623,7 +584,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 923,
+      "count": 903,
       "crudos": 30,
       "returned": 4
     },
@@ -652,7 +613,7 @@
       "what": "responsable compras",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 7,
+      "count": 6,
       "returned": 2
     },
     {
@@ -663,7 +624,7 @@
       "status": 200,
       "count": 208,
       "crudos": 30,
-      "returned": 3
+      "returned": 2
     },
     {
       "id": 14,
@@ -680,7 +641,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 142,
+      "count": 147,
       "crudos": 30,
       "returned": 2
     },
@@ -718,7 +679,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 201,
+      "count": 206,
       "crudos": 30,
       "returned": 4
     },
@@ -737,7 +698,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 142,
+      "count": 147,
       "crudos": 30,
       "returned": 2
     },
@@ -775,7 +736,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 526,
+      "count": 472,
       "crudos": 30,
       "returned": 0
     }
