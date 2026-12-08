@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T01:20:25.774Z",
-  "totalOfertas": 42,
+  "actualizado": "2026-12-08T05:57:44.539Z",
+  "totalOfertas": 40,
   "categorias": [
     {
       "id": 1,
@@ -55,6 +55,19 @@
       "title": "Sales & Operations Planning Manager - Hybrid",
       "company": "tobacco",
       "location": "Madrid",
+      "created": "2026-12-08T02:30:39Z",
+      "description": "As the Sales & Operations Planning Manager, you will play a crucial role in driving an accurate and reliable demand forecast, which is essential to our commercial success. Your efforts will ensure optimal stock availabil…",
+      "url": "https://www.adzuna.es/details/5993898068?utm_medium=api&utm_source=3c972d9b",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Adzuna",
+      "title": "Sales & Operations Planning Manager - Hybrid",
+      "company": "tobacco",
+      "location": "Madrid",
       "created": "2026-12-07T02:29:11Z",
       "description": "As the Sales & Operations Planning Manager , you will play a crucial role in driving an accurate and reliable demand forecast, which is essential to our commercial success. Your efforts will ensure optimal stock availabi…",
       "url": "https://www.adzuna.es/details/5992807304?utm_medium=api&utm_source=3c972d9b",
@@ -71,19 +84,6 @@
       "created": "2026-12-05T08:11:28Z",
       "description": "Description At Amazon, we're working to be the most Customer-centric company on earth. One customer experience that we're constantly looking to take to a new level is how we fulfill and deliver their orders. Our goal is …",
       "url": "https://www.adzuna.es/details/5990724251?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 1,
-      "catName": "Demand Planning Manager",
-      "fuente": "Adzuna",
-      "title": "Sales & Operations Planning Manager - Hybrid",
-      "company": "tobacco",
-      "location": "Madrid",
-      "created": "2026-12-05T02:28:28Z",
-      "description": "The Role As the Sales & Operations Planning Manager, you will play a crucial role in driving an accurate and reliable demand forecast, which is essential to our commercial success. Your efforts will ensure optimal stock …",
-      "url": "https://www.adzuna.es/details/5990278458?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -156,12 +156,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "EU Fleet Demand Manager, EU Vehicle Planning & Strategy",
-      "company": "Amazon.com",
+      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
+      "company": "Nutreco",
       "location": "Madrid",
-      "created": "2026-12-07T00:00:00.0000000",
-      "description": "&nbsp;...EU Fleet Demand Manager, EU Vehicle Planning & Strategy \r\n Job ID: 10615951 | Amazon Data Services Spain, S.L.U. \r\n At Amazon, we're working to be the most Customer-centric company on earth. One customer experie…",
-      "url": "https://es.jooble.org/jdp/1157240587602575486",
+      "created": "2026-12-03T00:00:00.0000000",
+      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
+      "url": "https://es.jooble.org/jdp/6546706639372644738",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -265,7 +265,7 @@
       "location": "Madrid",
       "created": "2026-12-02T17:13:08Z",
       "description": "RESPONSABLE DE LOGÍSTICA DE MATERIALES PARA PROTOTIPOS Ubicación: Madrid, MD, ES Perfil profesional: Defensa y Seguridad Experiencia requerida: Más de 2 años de experiencia Modalidad del puesto: Rol: S IV 826623-01/26…",
-      "url": "https://www.adzuna.es/land/ad/5986449197?se=aA0thqXy8RGC_uMHuCLbGg&utm_medium=api&utm_source=3c972d9b&v=7363A84E89B3EBD179577ADE4CBC80D06E020B41",
+      "url": "https://www.adzuna.es/land/ad/5986449197?se=yEaCQ8zy8RG80qc1QEbwvA&utm_medium=api&utm_source=3c972d9b&v=7363A84E89B3EBD179577ADE4CBC80D06E020B41",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -299,12 +299,12 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Jooble",
-      "title": "Responsable de logística",
+      "title": "Jefe/a | responsable logística",
       "company": "Doméstiko.com",
-      "location": "Arroyomolinos, Comunidad de Madrid",
-      "created": "2026-09-13T00:00:00.0000000",
-      "description": "El puesto se centra en la organización y coordinación de un equipo dentro de un entorno logístico en Arroyomolinos. La persona encargada deberá planificar las tareas diarias y hacer un seguimiento cercano del rendimiento…",
-      "url": "https://es.jooble.org/jdp/-8823056171216468944",
+      "location": "Meco, Comunidad de Madrid",
+      "created": "2026-09-24T00:00:00.0000000",
+      "description": "Se busca responsable de logística para trabajar en Meco, con jornada completa de 40 horas semanales. La persona seleccionada se encargará de planificar, controlar y hacer seguimiento de la operativa mediante indicadores,…",
+      "url": "https://es.jooble.org/jdp/269406109363742749",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -312,12 +312,12 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Jooble",
-      "title": "Jefe/a | responsable logística",
+      "title": "Responsable de logística",
       "company": "Doméstiko.com",
-      "location": "Meco, Comunidad de Madrid",
-      "created": "2026-09-24T00:00:00.0000000",
-      "description": "Se busca responsable de logística para trabajar en Meco, con jornada completa de 40 horas semanales. La persona seleccionada se encargará de planificar, controlar y hacer seguimiento de la operativa mediante indicadores,…",
-      "url": "https://es.jooble.org/jdp/269406109363742749",
+      "location": "Arroyomolinos, Comunidad de Madrid",
+      "created": "2026-09-13T00:00:00.0000000",
+      "description": "El puesto se centra en la organización y coordinación de un equipo dentro de un entorno logístico en Arroyomolinos. La persona encargada deberá planificar las tareas diarias y hacer un seguimiento cercano del rendimiento…",
+      "url": "https://es.jooble.org/jdp/-8823056171216468944",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -486,20 +486,7 @@
       "location": "Madrid",
       "created": "2026-11-28T16:59:59Z",
       "description": "¿Buscas desarrollar tu talento y un lugar dónde tu esfuerzo sea reconocido? Te ofrecemos un entorno dinámico, cercano y de futuro. Aquí, cada día es una nueva oportunidad para aprender, crecer y brillar. Imagina formar p…",
-      "url": "https://www.adzuna.es/land/ad/5981902854?se=2p9XiaXy8RGIp-gOppKEZg&utm_medium=api&utm_source=3c972d9b&v=3E2D04E003F134857E629E7231AE374717A52D0A",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 21,
-      "catName": "Demand Planner",
-      "fuente": "Jooble",
-      "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
-      "company": "Nutreco",
-      "location": "Madrid",
-      "created": "2026-12-03T00:00:00.0000000",
-      "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
-      "url": "https://es.jooble.org/jdp/6546706639372644738",
+      "url": "https://www.adzuna.es/land/ad/5981902854?se=1qx0Rszy8RG80qc1QEbwvA&utm_medium=api&utm_source=3c972d9b&v=3E2D04E003F134857E629E7231AE374717A52D0A",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -539,19 +526,6 @@
       "created": "2026-12-07T02:29:16Z",
       "description": "D&A Process Specialist – Supply Chain Data & PlanningWorld leader in allergyALK's aspiration is to become the world leader in allergy by helping as many people with allergy to a better life through prevention, diagnosis …",
       "url": "https://www.adzuna.es/details/5992807920?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Adzuna",
-      "title": "D&A Process Specialist – Supply Chain Data & Planning",
-      "company": "ALK",
-      "location": "Madrid",
-      "created": "2026-12-05T02:28:25Z",
-      "description": "D&A Process Specialist – Supply Chain Data & Planning World leader in allergy ALK's aspiration is to become the world leader in allergy by helping as many people with allergy to a better life through prevention, diagnosi…",
-      "url": "https://www.adzuna.es/details/5990277962?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -621,7 +595,7 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 2,
+      "count": 1,
       "returned": 1
     },
     {
@@ -649,7 +623,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1010,
+      "count": 968,
       "crudos": 30,
       "returned": 5
     },
@@ -773,8 +747,8 @@
       "what": "supply chain specialist",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 2,
-      "returned": 2
+      "count": 1,
+      "returned": 1
     },
     {
       "id": 23,
