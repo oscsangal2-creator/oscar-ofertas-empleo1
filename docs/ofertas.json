@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T23:09:20.925Z",
-  "totalOfertas": 45,
+  "actualizado": "2026-12-09T03:10:04.877Z",
+  "totalOfertas": 44,
   "categorias": [
     {
       "id": 1,
@@ -91,19 +91,6 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "EU Fleet Demand Lead | Vehicle Planning & Strategy",
-      "company": "Amazon.com",
-      "location": "Madrid",
-      "created": "2026-12-07T00:00:00.0000000",
-      "description": "&nbsp;...Amazon Data Services Spain, S.L.U. is seeking an EU Fleet Demand Manager to design scalable forecasting models for Europe and collaborate with Finance, Network Planning, and Delivery Service Partners. \r\n You wil…",
-      "url": "https://es.jooble.org/jdp/-8112555699607510864",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 1,
-      "catName": "Demand Planning Manager",
-      "fuente": "Jooble",
       "title": "Demand Planning Lead — Forecasting & Supply Alignment",
       "company": "PERNOD RICARD ESPAÑA",
       "location": "Madrid",
@@ -123,6 +110,19 @@
       "created": "2026-12-04T07:00:20.3430000",
       "description": "&nbsp;...seeking an IBP Lead for Iberia, based in Madrid, to own the market’s Integrated Business Planning process and lead its monthly cycle. You will lead and develop a three-person Demand Planning organization, streng…",
       "url": "https://es.jooble.org/jdp/8562574834866797774",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Jooble",
+      "title": "EU Fleet Demand Lead | Vehicle Planning & Strategy",
+      "company": "Amazon.com",
+      "location": "Madrid",
+      "created": "2026-12-07T00:00:00.0000000",
+      "description": "&nbsp;...Amazon Data Services Spain, S.L.U. is seeking an EU Fleet Demand Manager to design scalable forecasting models for Europe and collaborate with Finance, Network Planning, and Delivery Service Partners. \r\n You wil…",
+      "url": "https://es.jooble.org/jdp/-8112555699607510864",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -265,7 +265,7 @@
       "location": "Madrid",
       "created": "2026-12-02T17:13:08Z",
       "description": "RESPONSABLE DE LOGÍSTICA DE MATERIALES PARA PROTOTIPOS Ubicación: Madrid, MD, ES Perfil profesional: Defensa y Seguridad Experiencia requerida: Más de 2 años de experiencia Modalidad del puesto: Rol: S IV 826623-01/26…",
-      "url": "https://www.adzuna.es/details/5986449197?utm_medium=api&utm_source=3c972d9b",
+      "url": "https://www.adzuna.es/land/ad/5986449197?se=2JQhAn7z8RGUMdjNVZhpIA&utm_medium=api&utm_source=3c972d9b&v=7363A84E89B3EBD179577ADE4CBC80D06E020B41",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -338,12 +338,12 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Jooble",
-      "title": "Responsable de logística",
-      "company": "Doméstiko.com",
-      "location": "Arroyomolinos, Comunidad de Madrid",
-      "created": "2026-09-13T00:00:00.0000000",
-      "description": "El puesto se centra en la organización y coordinación de un equipo dentro de un entorno logístico en Arroyomolinos. La persona encargada deberá planificar las tareas diarias y hacer un seguimiento cercano del rendimiento…",
-      "url": "https://es.jooble.org/jdp/-8823056171216468944",
+      "title": "RESPONSABLE DE ALMACEN TORREJÓN DE ARDOZ H/M",
+      "company": "STEF",
+      "location": "Torrejón de Ardoz, Comunidad de Madrid",
+      "created": "2026-12-08T00:00:00.0000000",
+      "description": "&nbsp;...Operaciones logísticas\n Tiempo completo \r\n¿Te apetece asumir nuevos retos en un mundo que no deja de moverse? En STEF, líder europeo...&nbsp;&nbsp;...y logística a temperatura controlada. \r\n Tu misión: \r\n Como R…",
+      "url": "https://es.jooble.org/jdp/1172887112134946663",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -493,19 +493,6 @@
     {
       "cat": 21,
       "catName": "Demand Planner",
-      "fuente": "Adzuna",
-      "title": "Demand planner Sfera Moda Mujer",
-      "company": "El Corte Inglés",
-      "location": "Madrid",
-      "created": "2026-11-28T16:59:59Z",
-      "description": "¿Buscas desarrollar tu talento y un lugar dónde tu esfuerzo sea reconocido? Te ofrecemos un entorno dinámico, cercano y de futuro. Aquí, cada día es una nueva oportunidad para aprender, crecer y brillar. Imagina formar p…",
-      "url": "https://www.adzuna.es/details/5981902854?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 21,
-      "catName": "Demand Planner",
       "fuente": "Jooble",
       "title": "IBP Demand Planner — Iberia, Transforming Forecasts",
       "company": "Mondelēz International",
@@ -641,7 +628,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 9,
+      "count": 7,
       "returned": 3
     },
     {
@@ -688,7 +675,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1053,
+      "count": 1144,
       "crudos": 30,
       "returned": 6
     },
@@ -717,7 +704,7 @@
       "what": "responsable compras",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 7,
+      "count": 5,
       "returned": 1
     },
     {
@@ -774,8 +761,8 @@
       "what": "demand planner",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
-      "returned": 1
+      "count": 1,
+      "returned": 0
     },
     {
       "id": 21,
@@ -793,7 +780,7 @@
       "what": "planificador de demanda",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 1,
+      "count": 0,
       "returned": 0
     },
     {
