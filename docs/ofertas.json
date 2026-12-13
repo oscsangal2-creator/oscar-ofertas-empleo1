@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-13T07:17:22.377Z",
-  "totalOfertas": 44,
+  "actualizado": "2026-12-13T21:13:19.791Z",
+  "totalOfertas": 43,
   "categorias": [
     {
       "id": 1,
@@ -57,7 +57,7 @@
       "location": "Madrid",
       "created": "2026-12-12T17:06:06Z",
       "description": "The Role As the Sales & Operations Planning Manager , you will play a crucial role in driving an accurate and reliable demand forecast, which is essential to our commercial success. Your efforts will ensure optimal stock…",
-      "url": "https://www.adzuna.es/land/ad/6001411843?se=sjMRNsX28RGtX7yeciEipw&utm_medium=api&utm_source=3c972d9b&v=64CFE2352431C30A90639EA21F887295D13B5311",
+      "url": "https://www.adzuna.es/land/ad/6001411843?se=mKjX_jn38RGtX7yeciEipw&utm_medium=api&utm_source=3c972d9b&v=64CFE2352431C30A90639EA21F887295D13B5311",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -70,7 +70,7 @@
       "location": "Madrid",
       "created": "2026-12-10T17:08:54Z",
       "description": "In brief, you will be responsible for: To prepare a demand forecast for the Iberia business unit, based on data analysis, consolidation and agreement with commercial, trade & marketing teams Monitor and review monthly sa…",
-      "url": "https://www.adzuna.es/land/ad/5998039718?se=sjMRNsX28RGtX7yeciEipw&utm_medium=api&utm_source=3c972d9b&v=DA2EA0CCAE0A362375BC7F84A255A3666C90FA9F",
+      "url": "https://www.adzuna.es/land/ad/5998039718?se=mKjX_jn38RGtX7yeciEipw&utm_medium=api&utm_source=3c972d9b&v=DA2EA0CCAE0A362375BC7F84A255A3666C90FA9F",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -168,19 +168,6 @@
     {
       "cat": 2,
       "catName": "Supply Chain Manager",
-      "fuente": "Adzuna",
-      "title": "Process Manager - European Supply Chain H/F/X",
-      "company": "MARS",
-      "location": "Madrid",
-      "created": "2026-12-09T17:09:14Z",
-      "description": "Job Description: Segment : Royal Canin Contract : Permanent/CDI Location : Aimargues (France), Madrid (Spain), Bucharest (Romania) The associate on this position drives supply chain improvement actions across Europe (mar…",
-      "url": "https://www.adzuna.es/land/ad/5996232430?se=qgLMNsX28RGRkqseDWxfTA&utm_medium=api&utm_source=3c972d9b&v=9EF71597DD80489EF113CE852BB7C395CE4CEE47",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
       "fuente": "Jooble",
       "title": "SAP Supply Chain Management Team Manager (m/f/d)",
       "company": "Liebherr",
@@ -188,19 +175,6 @@
       "created": "2026-12-12T00:00:00.0000000",
       "description": "&nbsp;...SAP Supply Chain Management Team Manager (m/f/d)\r\n Madrid \r\n Job ID: \r\n85423\r\n Division: \r\n Liebherr International \r\n Company: \r\n Work area: \r\n Information technology / Software \r\n Country: \r\n ES \r\n Entry level:…",
       "url": "https://es.jooble.org/jdp/-7037792534282148189",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
-      "fuente": "Jooble",
-      "title": "Supply Chain Optimization Manager",
-      "company": "CHEP Espana SA",
-      "location": "Madrid",
-      "created": "2026-11-27T00:00:00.0000000",
-      "description": "&nbsp;...leadership, leveraging data insights to drive business growth, enhance decision-making, and support long-term success. \r\n\r\n\r\n Supply Chain Optimization Manager \r\n Location: Flexible across Europe \r\n Type: Full-t…",
-      "url": "https://es.jooble.org/jdp/888373879452088945",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -234,12 +208,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Clinical Supply Chain Manager",
-      "company": "IQVIA",
+      "title": "Supply Chain Transformation Manager",
+      "company": "E484 Sulzer Pumps Spain S.A.",
       "location": "Madrid",
-      "created": "2026-11-05T00:00:00.0000000",
-      "description": "&nbsp;...Step into a role where strategy meets impact. As a  Clinical Supply Chain Manager  , you will shape and drive the end‑to‑end supply strategy...&nbsp;&nbsp;...demand forecasts and packaging plans so that packed c…",
-      "url": "https://es.jooble.org/jdp/-7966941439840138707",
+      "created": "2026-12-12T00:00:00.0000000",
+      "description": "&nbsp;...society. \r\n\r\n About the role \r\n\r\n We are looking for a  Supply Chain Transformation Manager  to join our global Supply Chain team within Sulzer Services...&nbsp;&nbsp;...business value:  Support initiatives that…",
+      "url": "https://es.jooble.org/jdp/8187850168641295153",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -253,6 +227,19 @@
       "created": "2026-12-12T00:00:00.0000000",
       "description": "&nbsp;...Airbus Operations SL in Getafe (Madrid) seeks a proactive Supply Chain and Quality Manager to drive supplier performance across contracts, ensuring on-time delivery and high quality. You will oversee supplier ap…",
       "url": "https://es.jooble.org/jdp/-6217204195819062998",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 2,
+      "catName": "Supply Chain Manager",
+      "fuente": "Jooble",
+      "title": "Clinical Supply Chain Manager",
+      "company": "IQVIA",
+      "location": "Madrid",
+      "created": "2026-11-05T00:00:00.0000000",
+      "description": "&nbsp;...Step into a role where strategy meets impact. As a  Clinical Supply Chain Manager  , you will shape and drive the end‑to‑end supply strategy...&nbsp;&nbsp;...demand forecasts and packaging plans so that packed c…",
+      "url": "https://es.jooble.org/jdp/-7966941439840138707",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -637,7 +624,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 2652,
+      "count": 2578,
       "crudos": 30,
       "returned": 6
     },
@@ -647,8 +634,8 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 2,
-      "returned": 1
+      "count": 1,
+      "returned": 0
     },
     {
       "id": 2,
@@ -675,7 +662,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1280,
+      "count": 1254,
       "crudos": 30,
       "returned": 6
     },
@@ -751,7 +738,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 256,
+      "count": 239,
       "crudos": 30,
       "returned": 2
     },
@@ -770,7 +757,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 242,
+      "count": 237,
       "crudos": 30,
       "returned": 3
     },
