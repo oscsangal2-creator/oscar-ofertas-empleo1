@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T17:41:01.192Z",
+  "actualizado": "2026-12-17T21:45:08.170Z",
   "totalOfertas": 41,
   "categorias": [
     {
@@ -78,6 +78,19 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
+      "title": "Hybrid S&OP & Demand Planning Manager (Madrid)",
+      "company": "Imperial Brands",
+      "location": "Madrid",
+      "created": "2026-12-16T00:00:00.0000000",
+      "description": "&nbsp;...Imperial Brands in Madrid seeks a Sales & Operations Planning Manager to drive accurate demand forecasts, ensure stock availability, and support sales growth. You will lead the regional monthly forecast and IBP …",
+      "url": "https://es.jooble.org/jdp/-1997849704390414994",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Jooble",
       "title": "Iberia Integrated Business Planning & Demand Lead",
       "company": "Diageo",
       "location": "Madrid",
@@ -97,19 +110,6 @@
       "created": "2026-12-15T00:00:00.0000000",
       "description": "&nbsp;...Pernod Ricard España busca un profesional de planificación de la demanda para desarrollar, implementar y controlar la política de previsiones comerciales. Liderarás el proceso de forecast, colaborarás con Comerc…",
       "url": "https://es.jooble.org/jdp/7455498264825820885",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 1,
-      "catName": "Demand Planning Manager",
-      "fuente": "Jooble",
-      "title": "Hybrid S&OP & Demand Planning Manager (Madrid)",
-      "company": "Imperial Brands",
-      "location": "Madrid",
-      "created": "2026-12-16T00:00:00.0000000",
-      "description": "&nbsp;...Imperial Brands in Madrid seeks a Sales & Operations Planning Manager to drive accurate demand forecasts, ensure stock availability, and support sales growth. You will lead the regional monthly forecast and IBP …",
-      "url": "https://es.jooble.org/jdp/-1997849704390414994",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -693,7 +693,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 158,
+      "count": 159,
       "crudos": 30,
       "returned": 1
     },
@@ -750,7 +750,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 158,
+      "count": 159,
       "crudos": 30,
       "returned": 2
     },
