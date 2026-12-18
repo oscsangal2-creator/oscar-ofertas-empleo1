@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T21:45:08.170Z",
-  "totalOfertas": 41,
+  "actualizado": "2026-12-18T12:24:11.280Z",
+  "totalOfertas": 40,
   "categorias": [
     {
       "id": 1,
@@ -78,19 +78,6 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Hybrid S&OP & Demand Planning Manager (Madrid)",
-      "company": "Imperial Brands",
-      "location": "Madrid",
-      "created": "2026-12-16T00:00:00.0000000",
-      "description": "&nbsp;...Imperial Brands in Madrid seeks a Sales & Operations Planning Manager to drive accurate demand forecasts, ensure stock availability, and support sales growth. You will lead the regional monthly forecast and IBP …",
-      "url": "https://es.jooble.org/jdp/-1997849704390414994",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 1,
-      "catName": "Demand Planning Manager",
-      "fuente": "Jooble",
       "title": "Iberia Integrated Business Planning & Demand Lead",
       "company": "Diageo",
       "location": "Madrid",
@@ -133,7 +120,7 @@
       "title": "Hybrid Demand Planner - Sales & Forecasting (Iberia)",
       "company": "Nutreco",
       "location": "Madrid",
-      "created": "2026-12-13T00:00:00.0000000",
+      "created": "2026-12-18T00:00:00.0000000",
       "description": "&nbsp;...Nutreco is looking for a Data Analyst in Sales Planning based in Madrid. This role involves anticipating customer demand and translating it into forecasts for efficient production operations in Iberia. \r\n The id…",
       "url": "https://es.jooble.org/jdp/6546706639372644738",
       "salaryMin": null,
@@ -149,6 +136,19 @@
       "created": "2026-12-15T00:00:00.0000000",
       "description": "&nbsp;...Make It Possible. We are looking for an experienced Demand Planner to join our Iberia Demand Planning & Forecasting team, based in Madrid, Spain. This is a...&nbsp;&nbsp;...will also: \r\n Own the short‑term and l…",
       "url": "https://es.jooble.org/jdp/-1998445769800700304",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Jooble",
+      "title": "EU Fleet Demand Manager, EU Vehicle Planning & Strategy",
+      "company": "Amazon.com",
+      "location": "Madrid",
+      "created": "2026-12-17T00:00:00.0000000",
+      "description": "&nbsp;...EU Fleet Demand Manager, EU Vehicle Planning & Strategy \r\n Job ID: 10615951 | Amazon Data Services Spain, S.L.U. \r\n At Amazon, we're working to be the most Customer-centric company on earth. One customer experie…",
+      "url": "https://es.jooble.org/jdp/1157240587602575486",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -312,6 +312,19 @@
       "cat": 7,
       "catName": "Responsable de Compras",
       "fuente": "Adzuna",
+      "title": "Pricing & Promotions Manager",
+      "company": "Empresa no especificada",
+      "location": "Madrid",
+      "created": "2026-12-18T09:10:55Z",
+      "description": "Reportando al responsable de Compras en España, sus principales responsabilidades serán: Definir e implementar la estrategia de pricing por categoría, marca y canal, garantizando un posicionamiento competitivo y alineado…",
+      "url": "https://www.adzuna.es/details/6009377878?utm_medium=api&utm_source=3c972d9b",
+      "salaryMin": 25000,
+      "salaryMax": 30000
+    },
+    {
+      "cat": 7,
+      "catName": "Responsable de Compras",
+      "fuente": "Adzuna",
       "title": "Beca Departamento de Compras - (Madrid)",
       "company": "Hospes Hotels",
       "location": "Madrid",
@@ -406,22 +419,9 @@
       "title": "Data Analyst, SIOP & Power BI for Supply Chain",
       "company": "Hayward Holdings, Inc.",
       "location": "Madrid",
-      "created": "2026-12-13T00:00:00.0000000",
+      "created": "2026-12-18T00:00:00.0000000",
       "description": "&nbsp;...Hayward Holdings, Inc. in Madrid is seeking a Supply Chain Data Analyst to support the SIOP process. You will analyze ERP and supply chain data and develop Power BI dashboards to drive planning and inventory dec…",
       "url": "https://es.jooble.org/jdp/8596277802935490763",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 20,
-      "catName": "Data Analyst Supply Chain",
-      "fuente": "Jooble",
-      "title": "Global Supply Chain Analyst - Data Modeling & Insights",
-      "company": "Miebach Consulting, S.A.U.",
-      "location": "Madrid",
-      "created": "2026-12-17T00:00:00.0000000",
-      "description": "&nbsp;...Miebach Consulting, S.A.U. is seeking an Analyst to support growth by enhancing supply chain efficiency for clients worldwide. You will learn to understand client processes, identify pain points, and develop dat…",
-      "url": "https://es.jooble.org/jdp/8925064950998767842",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -481,19 +481,6 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Adzuna",
-      "title": "D&A Process Specialist – Supply Chain Data & Planning",
-      "company": "ALK",
-      "location": "Madrid",
-      "created": "2026-12-15T02:29:27Z",
-      "description": "D&A Process Specialist – Supply Chain Data & Planning World leader in allergy ALK's aspiration is to become the world leader in allergy by helping as many people with allergy to a better life through prevention, diagnosi…",
-      "url": "https://www.adzuna.es/details/6004425675?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Adzuna",
       "title": "Supply Chain Specialist Europe",
       "company": "Empresa no especificada",
       "location": "Madrid",
@@ -502,6 +489,19 @@
       "url": "https://www.adzuna.es/details/5995720469?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": 40000,
       "salaryMax": 45000
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
+      "title": "Aerospace Supply Chain & Supplier Performance Specialist",
+      "company": "Airbus SE",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-18T07:01:44.7970000",
+      "description": "&nbsp;...Airbus Operations SL is seeking a Supply Chain professional for its PIOGO position at the Getafe plant. The role manages the full supply lifecycle for assigned programs, coordinates suppliers and internal teams,…",
+      "url": "https://es.jooble.org/jdp/-5850805988296070838",
+      "salaryMin": null,
+      "salaryMax": null
     },
     {
       "cat": 23,
@@ -520,38 +520,25 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
+      "title": "Supply Chain Specialist Europe",
+      "company": "Michael Page",
+      "location": "Madrid",
+      "created": "2026-12-09T07:25:37.5300000",
+      "description": "&nbsp;...con el área de Demand Planning para alinear previsiones y necesidades de abastecimiento. \r\n Realizar seguimiento de los KPIs de Supply Chain, especialmente relacionados con nivel de servicio, disponibilidad de p…",
+      "url": "https://es.jooble.org/jdp/7122054498870295667",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
       "title": "Supply Chain Specialist",
       "company": "GRUPO ADECCO",
       "location": "Alcobendas, Comunidad de Madrid",
       "created": "2026-11-19T00:00:00.0000000",
       "description": "Como Supply Chain Specialist, serás responsable de:\n- Gestión integral y seguimiento de pedidos de hospitales.\n- Coordinación con proveedores/as logísticos y equipos internos.\n- Resolución de incidencias relacionadas con…",
       "url": "https://es.jooble.org/jdp/-8100238555145847335",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
-      "title": "Supply Chain Specialist Europe",
-      "company": "Michael Page",
-      "location": "Madrid",
-      "created": "2026-12-09T00:00:00.0000000",
-      "description": "&nbsp;...con el área de Demand Planning para alinear previsiones y necesidades de abastecimiento. \r\n Realizar seguimiento de los KPIs de Supply Chain, especialmente relacionados con nivel de servicio, disponibilidad de p…",
-      "url": "https://es.jooble.org/jdp/3999320851248786932",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló Nordic",
-      "location": "Madrid",
-      "created": "2026-12-13T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
-      "url": "https://es.jooble.org/jdp/4309246232597995351",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -598,7 +585,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3385,
+      "count": 3337,
       "crudos": 30,
       "returned": 6
     },
@@ -617,7 +604,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 266,
+      "count": 259,
       "crudos": 30,
       "returned": 6
     },
@@ -636,7 +623,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1090,
+      "count": 1138,
       "crudos": 30,
       "returned": 6
     },
@@ -655,7 +642,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 266,
+      "count": 259,
       "crudos": 30,
       "returned": 0
     },
@@ -665,8 +652,8 @@
       "what": "responsable compras",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 5,
-      "returned": 1
+      "count": 6,
+      "returned": 2
     },
     {
       "id": 7,
@@ -674,7 +661,7 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 266,
+      "count": 259,
       "crudos": 30,
       "returned": 5
     },
@@ -693,7 +680,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 159,
+      "count": 154,
       "crudos": 30,
       "returned": 1
     },
@@ -712,9 +699,9 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 246,
+      "count": 237,
       "crudos": 30,
-      "returned": 2
+      "returned": 1
     },
     {
       "id": 21,
@@ -731,7 +718,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 309,
+      "count": 295,
       "crudos": 30,
       "returned": 3
     },
@@ -750,7 +737,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 159,
+      "count": 154,
       "crudos": 30,
       "returned": 2
     },
@@ -760,8 +747,8 @@
       "what": "supply chain specialist",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 2,
-      "returned": 2
+      "count": 1,
+      "returned": 1
     },
     {
       "id": 23,
@@ -769,7 +756,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 268,
+      "count": 263,
       "crudos": 30,
       "returned": 6
     },
@@ -788,7 +775,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 739,
+      "count": 691,
       "crudos": 30,
       "returned": 0
     }
