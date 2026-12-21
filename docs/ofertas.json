@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T20:50:00.213Z",
+  "actualizado": "2026-12-21T23:59:55.849Z",
   "totalOfertas": 34,
   "categorias": [
     {
@@ -110,6 +110,19 @@
       "created": "2026-11-30T00:00:00.0000000",
       "description": "&nbsp;...Realizar una planificación integrada y alineada con los Centros de Producción, Manantiales, Demand Planning, Operaciones Logísticas y Compras, asegurando el cumplimiento del plan IBP y contribuyendo a la excelen…",
       "url": "https://es.jooble.org/jdp/832389012966073692",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Jooble",
+      "title": "Building Infrastructure and Transportation Project Manager / Design Manager",
+      "company": "AECOM",
+      "location": "Madrid",
+      "created": "2026-11-26T00:00:00.0000000",
+      "description": "&nbsp;...investment worldwide, our services are in great demand. We invite you to bring your bold ideas...&nbsp;&nbsp;...Rail Stations and Airports, from project planning to execution and closure....&nbsp;&nbsp;...servic…",
+      "url": "https://es.jooble.org/jdp/-8674636632685354658",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -252,7 +265,7 @@
       "location": "Madrid",
       "created": "2026-12-18T17:09:48Z",
       "description": "RESPONSABLE DE LOGÍSTICA CON DISCAPACIDAD (H.M.D) En ILUNION, empresa de personas que cree en las personas, necesitamos incorporar trabajadores/as que crean en sus competencias y que quieran crecer profesionalmente y nos…",
-      "url": "https://www.adzuna.es/details/6009904406?utm_medium=api&utm_source=3c972d9b",
+      "url": "https://www.adzuna.es/land/ad/6009904406?se=XmgjmZr98RGyMagwGNGV9w&utm_medium=api&utm_source=3c972d9b&v=615E780CA4A04B12C69ABAB4C75495AE370272A6",
       "salaryMin": 288,
       "salaryMax": 288
     },
@@ -344,19 +357,6 @@
       "created": "2026-11-25T00:00:00.0000000",
       "description": "&nbsp;...soluciones para lograr un futuro sostenible. \r\n ACCIONA, en su linea de Negocio de Construcción, precisa la incorporación de un/una Responsable de Compras - Control Proyecto en Madrid. \r\n Descripción del puesto …",
       "url": "https://es.jooble.org/jdp/-2111538989822537793",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 7,
-      "catName": "Responsable de Compras",
-      "fuente": "Jooble",
-      "title": "técnico de compras.",
-      "company": "Randstad",
-      "location": "Madrid",
-      "created": "2026-07-23T00:00:00.0000000",
-      "description": "La persona seleccionada será responsable de garantizar el suministro eficiente de materiales y recursos necesarios para la producción, coordinando...&nbsp;&nbsp;...y coordinación con proveedores y control   administrativ…",
-      "url": "https://es.jooble.org/jdp/4970586628521445709",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -507,9 +507,9 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1797,
+      "count": 1832,
       "crudos": 30,
-      "returned": 3
+      "returned": 4
     },
     {
       "id": 2,
@@ -526,7 +526,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 92,
+      "count": 91,
       "crudos": 30,
       "returned": 6
     },
@@ -564,7 +564,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 92,
+      "count": 91,
       "crudos": 30,
       "returned": 0
     },
@@ -583,9 +583,9 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 92,
+      "count": 91,
       "crudos": 30,
-      "returned": 4
+      "returned": 3
     },
     {
       "id": 14,
@@ -640,7 +640,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 102,
+      "count": 97,
       "crudos": 30,
       "returned": 2
     },
@@ -678,7 +678,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 80,
+      "count": 77,
       "crudos": 30,
       "returned": 2
     },
