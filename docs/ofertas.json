@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T13:48:02.624Z",
+  "actualizado": "2026-12-22T18:47:39.723Z",
   "totalOfertas": 33,
   "categorias": [
     {
@@ -78,12 +78,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Supply & Production Planner - temporal",
-      "company": "Talented people - Work with us - Mahou San Miguel",
+      "title": "DEMAND PLANNING EXECUTIVE",
+      "company": "PERNOD RICARD ESPAÑA",
       "location": "Madrid",
-      "created": "2026-11-30T00:00:00.0000000",
-      "description": "&nbsp;...Realizar una planificación integrada y alineada con los Centros de Producción, Manantiales, Demand Planning, Operaciones Logísticas y Compras, asegurando el cumplimiento del plan IBP y contribuyendo a la excelen…",
-      "url": "https://es.jooble.org/jdp/832389012966073692",
+      "created": "2026-11-23T00:00:00.0000000",
+      "description": "&nbsp;...maximizar la satisfacción de la demanda de los clientes con un mínimo...&nbsp;&nbsp;...de negocio en hipótesis y planes de demanda. \r\n• Participar activamente...&nbsp;&nbsp;...conjuntamente con Supply Planning y…",
+      "url": "https://es.jooble.org/jdp/5572671094638477106",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -104,25 +104,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "DEMAND PLANNING EXECUTIVE",
-      "company": "PERNOD RICARD ESPAÑA",
+      "title": "Supply & Production Planner - temporal",
+      "company": "Talented people - Work with us - Mahou San Miguel",
       "location": "Madrid",
-      "created": "2026-11-23T00:00:00.0000000",
-      "description": "&nbsp;...maximizar la satisfacción de la demanda de los clientes con un mínimo...&nbsp;&nbsp;...de negocio en hipótesis y planes de demanda. \r\n• Participar activamente...&nbsp;&nbsp;...conjuntamente con Supply Planning y…",
-      "url": "https://es.jooble.org/jdp/5572671094638477106",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 1,
-      "catName": "Demand Planning Manager",
-      "fuente": "Jooble",
-      "title": "Supply Chain Specialist Europe",
-      "company": "Michael Page",
-      "location": "Madrid",
-      "created": "2026-12-09T07:25:37.5300000",
-      "description": "&nbsp;...partir de las previsiones generadas por el equipo europeo de Demand Planning. \r\n Mantener una interacción continua con las plantas de fabricación...&nbsp;&nbsp;...Identificar de forma proactiva riesgos operativo…",
-      "url": "https://es.jooble.org/jdp/7122054498870295667",
+      "created": "2026-11-30T00:00:00.0000000",
+      "description": "&nbsp;...Realizar una planificación integrada y alineada con los Centros de Producción, Manantiales, Demand Planning, Operaciones Logísticas y Compras, asegurando el cumplimiento del plan IBP y contribuyendo a la excelen…",
+      "url": "https://es.jooble.org/jdp/832389012966073692",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -322,6 +309,19 @@
       "salaryMax": null
     },
     {
+      "cat": 3,
+      "catName": "Responsable de Logística",
+      "fuente": "Jooble",
+      "title": "Administrativo/a de compras",
+      "company": "Doméstiko.com",
+      "location": "Madrid",
+      "created": "2026-10-24T00:00:00.0000000",
+      "description": "El profesional a cargo de este puesto será responsable de gestionar y administrar las operaciones relacionadas con el proceso de compras...&nbsp;&nbsp;...directo al equipo de Compras en tareas administrativas y logística…",
+      "url": "https://es.jooble.org/jdp/1794788634729384494",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
       "cat": 7,
       "catName": "Responsable de Compras",
       "fuente": "Jooble",
@@ -357,19 +357,6 @@
       "created": "2026-11-25T00:00:00.0000000",
       "description": "&nbsp;...soluciones para lograr un futuro sostenible. \r\n ACCIONA, en su linea de Negocio de Construcción, precisa la incorporación de un/una Responsable de Compras - Control Proyecto en Madrid. \r\n Descripción del puesto …",
       "url": "https://es.jooble.org/jdp/-2111538989822537793",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 7,
-      "catName": "Responsable de Compras",
-      "fuente": "Jooble",
-      "title": "COMPRADOR/A. DISTRIBUCIÓN ALIMENTARIA. CORREDOR DEL HENARES",
-      "company": "Michael Page",
-      "location": "Madrid",
-      "created": "2026-12-05T00:00:00.0000000",
-      "description": "&nbsp;...Indefinido  Jornada: \r\n Jornada Completa  Experiencia: \r\n2 años de experiencia    Reportando a la Dirección de Compras, la persona seleccionada será responsable de gestionar categorías estratégicas dentro del ne…",
-      "url": "https://es.jooble.org/jdp/5837913461135964666",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -468,6 +455,19 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
+      "title": "Supply Chain Specialist Europe",
+      "company": "Michael Page",
+      "location": "Madrid",
+      "created": "2026-12-09T07:25:37.5300000",
+      "description": "&nbsp;...con el área de Demand Planning para alinear previsiones y necesidades de abastecimiento. \r\n Realizar seguimiento de los KPIs de Supply Chain, especialmente relacionados con nivel de servicio, disponibilidad de p…",
+      "url": "https://es.jooble.org/jdp/7122054498870295667",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
       "title": "Especialista Senior en Compras y Logística (Energías Renovables- EPC)",
       "company": "Grupo Ortiz",
       "location": "Madrid",
@@ -485,7 +485,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 8,
+      "count": 7,
       "returned": 2
     },
     {
@@ -494,9 +494,9 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1946,
+      "count": 1906,
       "crudos": 30,
-      "returned": 5
+      "returned": 4
     },
     {
       "id": 2,
@@ -534,7 +534,7 @@
       "status": 200,
       "count": 936,
       "crudos": 30,
-      "returned": 3
+      "returned": 4
     },
     {
       "id": 5,
@@ -572,7 +572,7 @@
       "status": 200,
       "count": 100,
       "crudos": 30,
-      "returned": 5
+      "returned": 4
     },
     {
       "id": 14,
@@ -608,7 +608,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 115,
+      "count": 117,
       "crudos": 30,
       "returned": 0
     },
@@ -684,7 +684,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 336,
+      "count": 348,
       "crudos": 30,
       "returned": 0
     }
