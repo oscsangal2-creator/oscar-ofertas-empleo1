@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T23:59:55.849Z",
-  "totalOfertas": 34,
+  "actualizado": "2026-12-22T13:48:02.624Z",
+  "totalOfertas": 33,
   "categorias": [
     {
       "id": 1,
@@ -78,6 +78,19 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
+      "title": "Supply & Production Planner - temporal",
+      "company": "Talented people - Work with us - Mahou San Miguel",
+      "location": "Madrid",
+      "created": "2026-11-30T00:00:00.0000000",
+      "description": "&nbsp;...Realizar una planificación integrada y alineada con los Centros de Producción, Manantiales, Demand Planning, Operaciones Logísticas y Compras, asegurando el cumplimiento del plan IBP y contribuyendo a la excelen…",
+      "url": "https://es.jooble.org/jdp/832389012966073692",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 1,
+      "catName": "Demand Planning Manager",
+      "fuente": "Jooble",
       "title": "Material Demand Planner - Airbus Space Spain",
       "company": "Airbus Defence and Space SAU",
       "location": "Getafe, Comunidad de Madrid",
@@ -104,12 +117,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Supply & Production Planner - temporal",
-      "company": "Talented people - Work with us - Mahou San Miguel",
+      "title": "Supply Chain Specialist Europe",
+      "company": "Michael Page",
       "location": "Madrid",
-      "created": "2026-11-30T00:00:00.0000000",
-      "description": "&nbsp;...Realizar una planificación integrada y alineada con los Centros de Producción, Manantiales, Demand Planning, Operaciones Logísticas y Compras, asegurando el cumplimiento del plan IBP y contribuyendo a la excelen…",
-      "url": "https://es.jooble.org/jdp/832389012966073692",
+      "created": "2026-12-09T07:25:37.5300000",
+      "description": "&nbsp;...partir de las previsiones generadas por el equipo europeo de Demand Planning. \r\n Mantener una interacción continua con las plantas de fabricación...&nbsp;&nbsp;...Identificar de forma proactiva riesgos operativo…",
+      "url": "https://es.jooble.org/jdp/7122054498870295667",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -117,12 +130,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Building Infrastructure and Transportation Project Manager / Design Manager",
-      "company": "AECOM",
+      "title": "Account Executive Large Enterprise",
+      "company": "Workday Espana SL",
       "location": "Madrid",
-      "created": "2026-11-26T00:00:00.0000000",
-      "description": "&nbsp;...investment worldwide, our services are in great demand. We invite you to bring your bold ideas...&nbsp;&nbsp;...Rail Stations and Airports, from project planning to execution and closure....&nbsp;&nbsp;...servic…",
-      "url": "https://es.jooble.org/jdp/-8674636632685354658",
+      "created": "2026-12-21T00:00:00.0000000",
+      "description": "&nbsp;...opportunities in assigned territory Performs account planning for assigned accounts, coordinating with...&nbsp;&nbsp;...qualifications, level of responsibility, demands of the role, work location and business...…",
+      "url": "https://es.jooble.org/jdp/-1147442873497509434",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -247,14 +260,14 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Adzuna",
-      "title": "Certified Optima Solutions Professional",
-      "company": "Ppg Industries, Inc.",
+      "title": "Gestor de Tráfico",
+      "company": "Transvolando SL",
       "location": "Madrid",
-      "created": "2026-12-19T02:31:44Z",
-      "description": "MisiónSerás responsable de gestionar las operaciones logísticas y los flujos de información de inventario entre PPG y los clientes del sector automoción, asegurando el suministro de materiales, la correcta facturación de…",
-      "url": "https://www.adzuna.es/details/6010435955?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
+      "created": "2026-12-22T06:52:41Z",
+      "description": "Este es un puesto de trabajo remoto. Buscamos un/a Gestor/a de Tráfico con experiencia en logística para sumarse a nuestro equipo. Esta persona será responsable de coordinar y gestionar la logística de los envíos de nues…",
+      "url": "https://www.adzuna.es/details/6016633890?utm_medium=api&utm_source=3c972d9b",
+      "salaryMin": 18000,
+      "salaryMax": 18000
     },
     {
       "cat": 3,
@@ -265,7 +278,7 @@
       "location": "Madrid",
       "created": "2026-12-18T17:09:48Z",
       "description": "RESPONSABLE DE LOGÍSTICA CON DISCAPACIDAD (H.M.D) En ILUNION, empresa de personas que cree en las personas, necesitamos incorporar trabajadores/as que crean en sus competencias y que quieran crecer profesionalmente y nos…",
-      "url": "https://www.adzuna.es/land/ad/6009904406?se=XmgjmZr98RGyMagwGNGV9w&utm_medium=api&utm_source=3c972d9b&v=615E780CA4A04B12C69ABAB4C75495AE370272A6",
+      "url": "https://www.adzuna.es/details/6009904406?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": 288,
       "salaryMax": 288
     },
@@ -309,19 +322,6 @@
       "salaryMax": null
     },
     {
-      "cat": 3,
-      "catName": "Responsable de Logística",
-      "fuente": "Jooble",
-      "title": "Administrativo/a de compras",
-      "company": "Doméstiko.com",
-      "location": "Madrid",
-      "created": "2026-10-24T00:00:00.0000000",
-      "description": "El profesional a cargo de este puesto será responsable de gestionar y administrar las operaciones relacionadas con el proceso de compras...&nbsp;&nbsp;...directo al equipo de Compras en tareas administrativas y logística…",
-      "url": "https://es.jooble.org/jdp/1794788634729384494",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
       "cat": 7,
       "catName": "Responsable de Compras",
       "fuente": "Jooble",
@@ -361,6 +361,32 @@
       "salaryMax": null
     },
     {
+      "cat": 7,
+      "catName": "Responsable de Compras",
+      "fuente": "Jooble",
+      "title": "COMPRADOR/A. DISTRIBUCIÓN ALIMENTARIA. CORREDOR DEL HENARES",
+      "company": "Michael Page",
+      "location": "Madrid",
+      "created": "2026-12-05T00:00:00.0000000",
+      "description": "&nbsp;...Indefinido  Jornada: \r\n Jornada Completa  Experiencia: \r\n2 años de experiencia    Reportando a la Dirección de Compras, la persona seleccionada será responsable de gestionar categorías estratégicas dentro del ne…",
+      "url": "https://es.jooble.org/jdp/5837913461135964666",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 7,
+      "catName": "Responsable de Compras",
+      "fuente": "Jooble",
+      "title": "técnico de compras.",
+      "company": "Randstad",
+      "location": "Madrid",
+      "created": "2026-07-23T00:00:00.0000000",
+      "description": "La persona seleccionada será responsable de garantizar el suministro eficiente de materiales y recursos necesarios para la producción, coordinando...&nbsp;&nbsp;...y coordinación con proveedores y control   administrativ…",
+      "url": "https://es.jooble.org/jdp/4970586628521445709",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
       "cat": 21,
       "catName": "Demand Planner",
       "fuente": "Adzuna",
@@ -376,13 +402,13 @@
     {
       "cat": 21,
       "catName": "Demand Planner",
-      "fuente": "Adzuna",
+      "fuente": "Jooble",
       "title": "Material Demand Planner - Airbus Space Spain",
-      "company": "Bright Horizons",
-      "location": "Madrid",
-      "created": "2026-12-19T02:30:49Z",
-      "description": "Job Description: An opportunity for a Material Requirements Planning (MRP) & Demand Specialist has arisen within Airbus Defence and Space, Getafe (Madrid). The selected candidate will join the Supply Chain & Material Pla…",
-      "url": "https://www.adzuna.es/details/6010429288?utm_medium=api&utm_source=3c972d9b",
+      "company": "Airbus",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-09T00:00:00.0000000",
+      "description": "&nbsp;...Material Demand Planner – Airbus Space Spain at Airbus. The main tasks of the jobholder will be.  What you'll do \r\n Demand Analysis & Validation \r\n Review and analyse material requirements generated by SAP MRP \r…",
+      "url": "https://es.jooble.org/jdp/-7118350744990986908",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -441,45 +467,6 @@
     {
       "cat": 23,
       "catName": "Supply Chain Specialist",
-      "fuente": "Adzuna",
-      "title": "Oracle Fusion Supply Chain & Manufacturing (Scm) Specialist",
-      "company": "Dexcom Corporation",
-      "location": "Madrid",
-      "created": "2026-12-19T02:30:50Z",
-      "description": "The CompanyDexcom Corporation (NASDAQ DXCM) is a pioneer and global leader in continuous glucose monitoring (CGM). Dexcom began as a small company with a big dream: To forever change how diabetes is managed. To unlock in…",
-      "url": "https://www.adzuna.es/details/6010429473?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Adzuna",
-      "title": "D&A Process Specialist – Supply Chain Data & Planning",
-      "company": "ALK",
-      "location": "Madrid",
-      "created": "2026-12-19T02:30:50Z",
-      "description": "D&A Process Specialist – Supply Chain Data & PlanningWorld leader in allergyALK's aspiration is to become the world leader in allergy by helping as many people with allergy to a better life through prevention, diagnosis …",
-      "url": "https://www.adzuna.es/details/6010429481?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
-      "title": "Supply Chain Specialist Europe",
-      "company": "Michael Page",
-      "location": "Madrid",
-      "created": "2026-12-09T07:25:37.5300000",
-      "description": "&nbsp;...con el área de Demand Planning para alinear previsiones y necesidades de abastecimiento. \r\n Realizar seguimiento de los KPIs de Supply Chain, especialmente relacionados con nivel de servicio, disponibilidad de p…",
-      "url": "https://es.jooble.org/jdp/7122054498870295667",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
       "title": "Especialista Senior en Compras y Logística (Energías Renovables- EPC)",
       "company": "Grupo Ortiz",
@@ -498,7 +485,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 12,
+      "count": 8,
       "returned": 2
     },
     {
@@ -507,9 +494,9 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1832,
+      "count": 1946,
       "crudos": 30,
-      "returned": 4
+      "returned": 5
     },
     {
       "id": 2,
@@ -517,7 +504,7 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 13,
+      "count": 7,
       "returned": 3
     },
     {
@@ -526,7 +513,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 91,
+      "count": 100,
       "crudos": 30,
       "returned": 6
     },
@@ -536,7 +523,7 @@
       "what": "responsable logistica",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
+      "count": 3,
       "returned": 2
     },
     {
@@ -545,49 +532,49 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 862,
-      "crudos": 30,
-      "returned": 4
-    },
-    {
-      "id": 5,
-      "name": "Supply Chain Coordinator",
-      "what": "supply chain coordinator",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 0,
-      "returned": 0
-    },
-    {
-      "id": 5,
-      "name": "Supply Chain Coordinator",
-      "what": "supply chain coordinator",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 91,
-      "crudos": 30,
-      "returned": 0
-    },
-    {
-      "id": 7,
-      "name": "Responsable de Compras",
-      "what": "responsable compras",
-      "fuente": "Adzuna",
-      "status": 200,
-      "count": 12,
-      "returned": 0
-    },
-    {
-      "id": 7,
-      "name": "Responsable de Compras",
-      "what": "responsable compras",
-      "fuente": "Jooble",
-      "status": 200,
-      "count": 91,
+      "count": 936,
       "crudos": 30,
       "returned": 3
     },
     {
+      "id": 5,
+      "name": "Supply Chain Coordinator",
+      "what": "supply chain coordinator",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 0,
+      "returned": 0
+    },
+    {
+      "id": 5,
+      "name": "Supply Chain Coordinator",
+      "what": "supply chain coordinator",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 100,
+      "crudos": 30,
+      "returned": 0
+    },
+    {
+      "id": 7,
+      "name": "Responsable de Compras",
+      "what": "responsable compras",
+      "fuente": "Adzuna",
+      "status": 200,
+      "count": 11,
+      "returned": 0
+    },
+    {
+      "id": 7,
+      "name": "Responsable de Compras",
+      "what": "responsable compras",
+      "fuente": "Jooble",
+      "status": 200,
+      "count": 100,
+      "crudos": 30,
+      "returned": 5
+    },
+    {
       "id": 14,
       "name": "Inventory Planning Specialist",
       "what": "inventory planner",
@@ -602,7 +589,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 44,
+      "count": 48,
       "crudos": 30,
       "returned": 0
     },
@@ -621,7 +608,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 105,
+      "count": 115,
       "crudos": 30,
       "returned": 0
     },
@@ -631,8 +618,8 @@
       "what": "demand planner",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
-      "returned": 4
+      "count": 3,
+      "returned": 3
     },
     {
       "id": 21,
@@ -640,9 +627,9 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 97,
+      "count": 106,
       "crudos": 30,
-      "returned": 2
+      "returned": 3
     },
     {
       "id": 22,
@@ -659,7 +646,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 44,
+      "count": 48,
       "crudos": 30,
       "returned": 1
     },
@@ -669,8 +656,8 @@
       "what": "supply chain specialist",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
-      "returned": 4
+      "count": 2,
+      "returned": 2
     },
     {
       "id": 23,
@@ -678,7 +665,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 77,
+      "count": 86,
       "crudos": 30,
       "returned": 2
     },
@@ -697,7 +684,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 324,
+      "count": 336,
       "crudos": 30,
       "returned": 0
     }
