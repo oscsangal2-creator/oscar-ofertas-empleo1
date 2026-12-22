@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:47:39.723Z",
+  "actualizado": "2026-12-22T22:42:55.982Z",
   "totalOfertas": 33,
   "categorias": [
     {
@@ -78,12 +78,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "DEMAND PLANNING EXECUTIVE",
-      "company": "PERNOD RICARD ESPAÑA",
-      "location": "Madrid",
-      "created": "2026-11-23T00:00:00.0000000",
-      "description": "&nbsp;...maximizar la satisfacción de la demanda de los clientes con un mínimo...&nbsp;&nbsp;...de negocio en hipótesis y planes de demanda. \r\n• Participar activamente...&nbsp;&nbsp;...conjuntamente con Supply Planning y…",
-      "url": "https://es.jooble.org/jdp/5572671094638477106",
+      "title": "Material Demand Planner - Airbus Space Spain",
+      "company": "Airbus Defence and Space SAU",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-09T00:00:00.0000000",
+      "description": "&nbsp;...Description: \r\n An opportunity for a  Material Requirements Planning (MRP) & Demand Specialist  has arisen within Airbus Defence and Space, Getafe...&nbsp;&nbsp;...,  health insurance, employee stock options, re…",
+      "url": "https://es.jooble.org/jdp/3629947013424146401",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -91,12 +91,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Material Demand Planner - Airbus Space Spain",
-      "company": "Airbus Defence and Space SAU",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-12-09T00:00:00.0000000",
-      "description": "&nbsp;...Description: \r\n An opportunity for a  Material Requirements Planning (MRP) & Demand Specialist  has arisen within Airbus Defence and Space, Getafe...&nbsp;&nbsp;...,  health insurance, employee stock options, re…",
-      "url": "https://es.jooble.org/jdp/3629947013424146401",
+      "title": "DEMAND PLANNING EXECUTIVE",
+      "company": "PERNOD RICARD ESPAÑA",
+      "location": "Madrid",
+      "created": "2026-11-23T00:00:00.0000000",
+      "description": "&nbsp;...maximizar la satisfacción de la demanda de los clientes con un mínimo...&nbsp;&nbsp;...de negocio en hipótesis y planes de demanda. \r\n• Participar activamente...&nbsp;&nbsp;...conjuntamente con Supply Planning y…",
+      "url": "https://es.jooble.org/jdp/5572671094638477106",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -513,7 +513,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 100,
+      "count": 101,
       "crudos": 30,
       "returned": 6
     },
@@ -532,7 +532,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 936,
+      "count": 878,
       "crudos": 30,
       "returned": 4
     },
@@ -551,7 +551,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 100,
+      "count": 101,
       "crudos": 30,
       "returned": 0
     },
@@ -570,7 +570,7 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 100,
+      "count": 101,
       "crudos": 30,
       "returned": 4
     },
@@ -589,7 +589,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 48,
+      "count": 46,
       "crudos": 30,
       "returned": 0
     },
@@ -646,7 +646,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 48,
+      "count": 46,
       "crudos": 30,
       "returned": 1
     },
@@ -665,7 +665,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 86,
+      "count": 87,
       "crudos": 30,
       "returned": 2
     },
@@ -684,7 +684,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 348,
+      "count": 349,
       "crudos": 30,
       "returned": 0
     }
