@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T18:21:52.456Z",
-  "totalOfertas": 39,
+  "actualizado": "2026-12-25T22:26:26.386Z",
+  "totalOfertas": 38,
   "categorias": [
     {
       "id": 1,
@@ -221,12 +221,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Supply Chain Optimization Manager",
-      "company": "CHEP Espana SA",
-      "location": "Madrid",
-      "created": "2026-11-19T00:00:00.0000000",
-      "description": "&nbsp;...leadership, leveraging data insights to drive business growth, enhance decision-making, and support long-term success. \r\n\r\n\r\n Supply Chain Optimization Manager \r\n Location: Flexible across Europe \r\n Type: Full-t…",
-      "url": "https://es.jooble.org/jdp/7886512897022195083",
+      "title": "Supply Chain Interim Manager",
+      "company": "ARQUIMEA",
+      "location": "Torrejón de Ardoz, Comunidad de Madrid",
+      "created": "2026-12-22T00:00:00.0000000",
+      "description": "&nbsp;...fabricación y décadas de experiencia  colaborando con las principales empresas del sector. \r\n\r\n Estamos buscando un/a Supply Chain Interim Management con el fin de garantizar la continuidad y fiabilidad de la ca…",
+      "url": "https://es.jooble.org/jdp/-2733209772574225386",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -318,19 +318,6 @@
       "created": "2026-12-02T00:00:00.0000000",
       "description": "El puesto de coordinador de logística se centra en la gestión integral de las operaciones de transporte marítimo y terrestre para una empresa industrial. La persona seleccionada será responsable de asegurar el flujo efic…",
       "url": "https://es.jooble.org/jdp/-1454846571813868802",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 3,
-      "catName": "Responsable de Logística",
-      "fuente": "Jooble",
-      "title": "RESPONSABLE DE ALMACEN TORREJÓN DE ARDOZ H/M",
-      "company": "STEF",
-      "location": "Torrejón de Ardoz, Comunidad de Madrid",
-      "created": "2026-12-23T00:00:00.0000000",
-      "description": "&nbsp;...Operaciones logísticas \r\n Tiempo completo \r\n¿Te apetece asumir nuevos retos en un mundo que no deja de moverse? En STEF, líder europeo...&nbsp;&nbsp;...y logística a temperatura controlada. \r\n Tu misión: \r\n Como…",
-      "url": "https://es.jooble.org/jdp/1172887112134946663",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -494,6 +481,19 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
+      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
+      "company": "ALK-Abelló Nordic",
+      "location": "Madrid",
+      "created": "2026-12-23T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
+      "url": "https://es.jooble.org/jdp/4309246232597995351",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
       "title": "D&A Supply Chain Data & Planning Specialist",
       "company": "ALK-Abelló A/S",
       "location": "Madrid",
@@ -530,19 +530,6 @@
       "salaryMax": null
     },
     {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló Nordic",
-      "location": "Madrid",
-      "created": "2026-12-23T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
-      "url": "https://es.jooble.org/jdp/4309246232597995351",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
@@ -572,7 +559,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3240,
+      "count": 3079,
       "crudos": 30,
       "returned": 6
     },
@@ -610,9 +597,9 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1117,
+      "count": 1091,
       "crudos": 30,
-      "returned": 6
+      "returned": 5
     },
     {
       "id": 5,
@@ -762,7 +749,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 755,
+      "count": 743,
       "crudos": 30,
       "returned": 1
     }
