@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:22:04.125Z",
+  "actualizado": "2026-12-26T21:20:42.976Z",
   "totalOfertas": 37,
   "categorias": [
     {
@@ -469,11 +469,11 @@
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
       "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló, A/S",
+      "company": "ALK-Abelló Nordic",
       "location": "Madrid",
-      "created": "2026-12-26T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
-      "url": "https://es.jooble.org/jdp/7852296614025497707",
+      "created": "2026-12-23T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
+      "url": "https://es.jooble.org/jdp/4309246232597995351",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -482,11 +482,11 @@
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
       "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló Nordic",
+      "company": "ALK-Abelló, A/S",
       "location": "Madrid",
-      "created": "2026-12-23T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
-      "url": "https://es.jooble.org/jdp/4309246232597995351",
+      "created": "2026-12-26T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
+      "url": "https://es.jooble.org/jdp/7852296614025497707",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -507,12 +507,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Excelencia Operativa y Supply Chain Alimentario",
-      "company": "Eurest",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-12-25T14:59:55.6300000",
-      "description": "&nbsp;...Compass Group España busca un/a Gestor/a de Mejora Continua Supply Chain para su departamento logístico. Se requiere formación relacionada con logística, al menos dos años de experiencia en plataformas alimentar…",
-      "url": "https://es.jooble.org/jdp/5725582524681573540",
+      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
+      "company": "Resource Group",
+      "location": "Madrid",
+      "created": "2026-12-26T14:58:56.4000000",
+      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
+      "url": "https://es.jooble.org/jdp/6127996859449592387",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -520,12 +520,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
-      "company": "Resource Group",
-      "location": "Madrid",
-      "created": "2026-12-26T14:58:56.4000000",
-      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
-      "url": "https://es.jooble.org/jdp/6127996859449592387",
+      "title": "Especialista en Excelencia Operativa y Supply Chain Alimentario",
+      "company": "Eurest",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-25T14:59:55.6300000",
+      "description": "&nbsp;...Compass Group España busca un/a Gestor/a de Mejora Continua Supply Chain para su departamento logístico. Se requiere formación relacionada con logística, al menos dos años de experiencia en plataformas alimentar…",
+      "url": "https://es.jooble.org/jdp/5725582524681573540",
       "salaryMin": null,
       "salaryMax": null
     }
@@ -546,7 +546,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3032,
+      "count": 3082,
       "crudos": 30,
       "returned": 6
     },
@@ -584,7 +584,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1106,
+      "count": 1072,
       "crudos": 30,
       "returned": 5
     },
@@ -660,7 +660,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 239,
+      "count": 244,
       "crudos": 30,
       "returned": 1
     },
@@ -679,7 +679,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 207,
+      "count": 215,
       "crudos": 30,
       "returned": 4
     },
@@ -717,7 +717,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 177,
+      "count": 183,
       "crudos": 30,
       "returned": 6
     },
@@ -736,7 +736,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 720,
+      "count": 725,
       "crudos": 30,
       "returned": 2
     }
