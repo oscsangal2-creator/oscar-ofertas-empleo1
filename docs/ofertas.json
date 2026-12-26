@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-25T22:26:26.386Z",
-  "totalOfertas": 38,
+  "actualizado": "2026-12-26T12:46:11.877Z",
+  "totalOfertas": 36,
   "categorias": [
     {
       "id": 1,
@@ -286,6 +286,19 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Jooble",
+      "title": "Responsable de Almacén y Distribución (MADRID - SEVILLA)",
+      "company": "Michael Page",
+      "location": "Madrid",
+      "created": "2026-12-24T07:25:31.7500000",
+      "description": "&nbsp;...disponibilidad para trasladarse de forma frecuente a Sevilla, y asumirá las siguientes funciones: \r\n Colaborar con el departamento de Logística para coordinar las necesidades de distribución. \r\n Supervisar y coo…",
+      "url": "https://es.jooble.org/jdp/-3369808446886203296",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 3,
+      "catName": "Responsable de Logística",
+      "fuente": "Jooble",
       "title": "Director de logística",
       "company": "Doméstiko.com",
       "location": "Madrid",
@@ -299,25 +312,12 @@
       "cat": 3,
       "catName": "Responsable de Logística",
       "fuente": "Jooble",
-      "title": "Responsable de almacén (turno fijo tarde-noche)",
-      "company": "Doméstiko.com",
-      "location": "Madrid",
-      "created": "2026-12-14T00:00:00.0000000",
-      "description": "El responsable de almacén desempeña un papel crucial en la gestión logística diaria, coordinando las actividades del equipo y los recursos para garantizar la eficiencia operativa. Sus funciones abarcan desde la organizac…",
-      "url": "https://es.jooble.org/jdp/-2244487492097163109",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 3,
-      "catName": "Responsable de Logística",
-      "fuente": "Jooble",
-      "title": "Especialista en logística de transporte marítimo y terrestre",
-      "company": "Doméstiko.com",
-      "location": "Madrid",
-      "created": "2026-12-02T00:00:00.0000000",
-      "description": "El puesto de coordinador de logística se centra en la gestión integral de las operaciones de transporte marítimo y terrestre para una empresa industrial. La persona seleccionada será responsable de asegurar el flujo efic…",
-      "url": "https://es.jooble.org/jdp/-1454846571813868802",
+      "title": "RESPONSABLE DE ALMACEN TORREJÓN DE ARDOZ H/M",
+      "company": "STEF",
+      "location": "Torrejón de Ardoz, Comunidad de Madrid",
+      "created": "2026-12-23T00:00:00.0000000",
+      "description": "&nbsp;...Operaciones logísticas \r\n Tiempo completo \r\n¿Te apetece asumir nuevos retos en un mundo que no deja de moverse? En STEF, líder europeo...&nbsp;&nbsp;...y logística a temperatura controlada. \r\n Tu misión: \r\n Como…",
+      "url": "https://es.jooble.org/jdp/1172887112134946663",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -344,32 +344,6 @@
       "created": "2026-12-03T12:55:47.0474060+00:00",
       "description": "&nbsp;...General y a la central en Bélgica. \r\nAsumirás la responsabilidad integral de la estrategia de compras, el surtido, la negociación con proveedores y la rentabilidad...&nbsp;&nbsp;...Managers y 1 Pricing & Promo S…",
       "url": "https://es.jooble.org/jdp/4843635611540330497",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 7,
-      "catName": "Responsable de Compras",
-      "fuente": "Jooble",
-      "title": "Responsable de compras y producto",
-      "company": "🌐Create",
-      "location": "Madrid",
-      "created": "2026-11-06T19:10:43.1953451+00:00",
-      "description": "En CREATE buscamos un/a Responsable de compras y producto para incorporarse a nuestro equipo en las oficinas de Madrid. En este rol, te encargarás de dirigir la estrategia de compras y producto desarrollando el portfolio…",
-      "url": "https://es.jooble.org/jdp/-1323603235051801236",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 7,
-      "catName": "Responsable de Compras",
-      "fuente": "Jooble",
-      "title": "Responsable de Compras - Control Proyecto",
-      "company": "Acciona Construcción Iberia S.A",
-      "location": "Madrid",
-      "created": "2026-11-25T00:00:00.0000000",
-      "description": "&nbsp;...soluciones para lograr un futuro sostenible. \r\n ACCIONA, en su linea de Negocio de Construcción, precisa la incorporación de un/una Responsable de Compras - Control Proyecto en Madrid. \r\n Descripción del puesto …",
-      "url": "https://es.jooble.org/jdp/-2111538989822537793",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -455,19 +429,6 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
-      "company": "BYD Europe",
-      "location": "Madrid",
-      "created": "2026-12-25T00:00:00.0000000",
-      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
-      "url": "https://es.jooble.org/jdp/6954946328867235333",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
       "title": "Aerospace Supply Chain & Supplier Performance Specialist",
       "company": "Airbus",
       "location": "Getafe, Comunidad de Madrid",
@@ -481,12 +442,25 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló Nordic",
+      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
+      "company": "BYD Europe",
       "location": "Madrid",
-      "created": "2026-12-23T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló Nordic, a leader in allergy treatments, is seeking a D&A Process Specialist within Global IT. This role involves supporting the data foundation for Product Supply Planning and ensuring the accuracy of…",
-      "url": "https://es.jooble.org/jdp/4309246232597995351",
+      "created": "2026-12-25T00:00:00.0000000",
+      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
+      "url": "https://es.jooble.org/jdp/6954946328867235333",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
+      "title": "Supply Chain Specialist Europe",
+      "company": "Michael Page",
+      "location": "Madrid",
+      "created": "2026-12-09T00:00:00.0000000",
+      "description": "&nbsp;...seguimiento de mercancía en tránsito, costes logísticos y niveles de inventario. \r\n Monitorizar los principales indicadores de Supply Chain, contribuyendo al cumplimiento de un  nivel de servicio mínimo del 98,5…",
+      "url": "https://es.jooble.org/jdp/6689205612175089094",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -550,7 +524,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 3,
+      "count": 5,
       "returned": 0
     },
     {
@@ -569,7 +543,7 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
+      "count": 3,
       "returned": 2
     },
     {
@@ -578,7 +552,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 221,
+      "count": 215,
       "crudos": 30,
       "returned": 6
     },
@@ -597,7 +571,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1091,
+      "count": 1066,
       "crudos": 30,
       "returned": 5
     },
@@ -616,7 +590,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 221,
+      "count": 215,
       "crudos": 30,
       "returned": 0
     },
@@ -626,7 +600,7 @@
       "what": "responsable compras",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 10,
+      "count": 9,
       "returned": 0
     },
     {
@@ -635,9 +609,9 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 221,
+      "count": 215,
       "crudos": 30,
-      "returned": 4
+      "returned": 2
     },
     {
       "id": 14,
@@ -692,7 +666,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 231,
+      "count": 216,
       "crudos": 30,
       "returned": 4
     },
@@ -730,7 +704,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 192,
+      "count": 186,
       "crudos": 30,
       "returned": 6
     },
@@ -740,7 +714,7 @@
       "what": "especialista supply chain",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 1,
+      "count": 2,
       "returned": 0
     },
     {
