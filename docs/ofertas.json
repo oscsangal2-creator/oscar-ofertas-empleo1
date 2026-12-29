@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-28T21:59:58.833Z",
-  "totalOfertas": 39,
+  "actualizado": "2026-12-29T01:27:34.476Z",
+  "totalOfertas": 38,
   "categorias": [
     {
       "id": 1,
@@ -155,19 +155,6 @@
     {
       "cat": 2,
       "catName": "Supply Chain Manager",
-      "fuente": "Adzuna",
-      "title": "SAP Supply Chain & Logistics Transformation Manager",
-      "company": "Accenture España",
-      "location": "Madrid",
-      "created": "2026-12-18T17:09:23Z",
-      "description": "SAP Supply Chain & Logistics Transformation Manager (L7) IRPT SAP | Communications, Media & Technology | EMEA Location: across Europe Role Overview We are looking for an experienced SAP Supply Chain & Logistics Transform…",
-      "url": "https://www.adzuna.es/details/6009901642?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": 600,
-      "salaryMax": 900
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
       "fuente": "Jooble",
       "title": "SCQM - Supply Chain and Quality Manager - Aerostructures Doors",
       "company": "Airbus SE",
@@ -259,19 +246,6 @@
     {
       "cat": 3,
       "catName": "Responsable de Logística",
-      "fuente": "Adzuna",
-      "title": "RESPONSABLE DE LOGÍSTICA CON DISCAPACIDAD (H/M/D) ARROYOMOLINOS",
-      "company": "Ilunion",
-      "location": "Madrid",
-      "created": "2026-12-18T17:09:48Z",
-      "description": "RESPONSABLE DE LOGÍSTICA CON DISCAPACIDAD (H.M.D) En ILUNION, empresa de personas que cree en las personas, necesitamos incorporar trabajadores/as que crean en sus competencias y que quieran crecer profesionalmente y nos…",
-      "url": "https://www.adzuna.es/details/6009904406?utm_medium=api&utm_source=3c972d9b",
-      "salaryMin": 288,
-      "salaryMax": 288
-    },
-    {
-      "cat": 3,
-      "catName": "Responsable de Logística",
       "fuente": "Jooble",
       "title": "Responsable de Logística",
       "company": "Elis Manomatic SAU",
@@ -331,6 +305,19 @@
       "created": "2026-12-28T00:00:00.0000000",
       "description": "&nbsp;...Operaciones logísticas \r\n Tiempo completo \r\n¿Te apetece asumir nuevos retos en un mundo que no deja de moverse? En STEF, líder europeo...&nbsp;&nbsp;...y logística a temperatura controlada. \r\n Tu misión: \r\n Como…",
       "url": "https://es.jooble.org/jdp/1172887112134946663",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 3,
+      "catName": "Responsable de Logística",
+      "fuente": "Jooble",
+      "title": "Responsable de almacén (turno fijo tarde-noche)",
+      "company": "Doméstiko.com",
+      "location": "Madrid",
+      "created": "2026-12-14T00:00:00.0000000",
+      "description": "El responsable de almacén desempeña un papel crucial en la gestión logística diaria, coordinando las actividades del equipo y los recursos para garantizar la eficiencia operativa. Sus funciones abarcan desde la organizac…",
+      "url": "https://es.jooble.org/jdp/-2244487492097163109",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -455,12 +442,12 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Aerospace Supply Chain & Supplier Performance Specialist",
-      "company": "Airbus",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-12-28T00:00:00.0000000",
-      "description": "&nbsp;...Airbus Operations SL is seeking a Supply Chain professional for its PIOGO position at the Getafe plant. The role manages the full supply lifecycle for assigned programs, coordinates suppliers and internal teams,…",
-      "url": "https://es.jooble.org/jdp/-5850805988296070838",
+      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
+      "company": "BYD Europe",
+      "location": "Madrid",
+      "created": "2026-12-25T00:00:00.0000000",
+      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
+      "url": "https://es.jooble.org/jdp/6954946328867235333",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -468,12 +455,12 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
-      "company": "BYD Europe",
-      "location": "Madrid",
-      "created": "2026-12-25T00:00:00.0000000",
-      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
-      "url": "https://es.jooble.org/jdp/6954946328867235333",
+      "title": "Aerospace Supply Chain & Supplier Performance Specialist",
+      "company": "Airbus",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-28T00:00:00.0000000",
+      "description": "&nbsp;...Airbus Operations SL is seeking a Supply Chain professional for its PIOGO position at the Getafe plant. The role manages the full supply lifecycle for assigned programs, coordinates suppliers and internal teams,…",
+      "url": "https://es.jooble.org/jdp/-5850805988296070838",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -507,12 +494,12 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló, A/S",
+      "title": "Rail Supply Chain & Materials Planning Specialist",
+      "company": "Alstom",
       "location": "Madrid",
-      "created": "2026-12-26T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
-      "url": "https://es.jooble.org/jdp/7852296614025497707",
+      "created": "2026-12-25T14:59:57.3370000",
+      "description": " Alstom busca un/a Planificador/a de Materiales para su equipo de Madrid. Gestionarás necesidades de aprovisionamiento con herramientas MRP y coordinarás compras, producción, logística, almacén e ingeniería para asegurar…",
+      "url": "https://es.jooble.org/jdp/4460651079540550447",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -520,12 +507,12 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Rail Supply Chain & Materials Planning Specialist",
-      "company": "Alstom",
+      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
+      "company": "ALK-Abelló, A/S",
       "location": "Madrid",
-      "created": "2026-12-25T14:59:57.3370000",
-      "description": " Alstom busca un/a Planificador/a de Materiales para su equipo de Madrid. Gestionarás necesidades de aprovisionamiento con herramientas MRP y coordinarás compras, producción, logística, almacén e ingeniería para asegurar…",
-      "url": "https://es.jooble.org/jdp/4460651079540550447",
+      "created": "2026-12-26T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
+      "url": "https://es.jooble.org/jdp/7852296614025497707",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -563,7 +550,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 7,
+      "count": 6,
       "returned": 0
     },
     {
@@ -582,8 +569,8 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 4,
-      "returned": 3
+      "count": 3,
+      "returned": 2
     },
     {
       "id": 2,
@@ -601,8 +588,8 @@
       "what": "responsable logistica",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 6,
-      "returned": 2
+      "count": 5,
+      "returned": 1
     },
     {
       "id": 3,
@@ -610,9 +597,9 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1158,
+      "count": 1130,
       "crudos": 30,
-      "returned": 5
+      "returned": 6
     },
     {
       "id": 5,
@@ -639,7 +626,7 @@
       "what": "responsable compras",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 8,
+      "count": 4,
       "returned": 0
     },
     {
@@ -686,7 +673,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 245,
+      "count": 242,
       "crudos": 30,
       "returned": 1
     },
