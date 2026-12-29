@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T01:27:34.476Z",
-  "totalOfertas": 38,
+  "actualizado": "2026-12-29T14:50:26.145Z",
+  "totalOfertas": 41,
   "categorias": [
     {
       "id": 1,
@@ -52,12 +52,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Iberia Integrated Business Planning & Demand Lead",
-      "company": "Diageo",
+      "title": "Demand Planning Lead — Forecasting & Supply Alignment",
+      "company": "PERNOD RICARD ESPAÑA",
       "location": "Madrid",
-      "created": "2026-12-24T00:00:00.0000000",
-      "description": "&nbsp;...seeking an IBP Lead for Iberia, based in Madrid, to own the market’s Integrated Business Planning process and lead its monthly cycle. You will lead and develop a three-person Demand Planning organization, streng…",
-      "url": "https://es.jooble.org/jdp/8562574834866797774",
+      "created": "2026-12-25T00:00:00.0000000",
+      "description": "&nbsp;...Pernod Ricard España busca un profesional de planificación de la demanda para desarrollar, implementar y controlar la política de previsiones comerciales. Liderarás el proceso de forecast, colaborarás con Comerc…",
+      "url": "https://es.jooble.org/jdp/7455498264825820885",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -65,12 +65,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Demand Planning Lead — Forecasting & Supply Alignment",
-      "company": "PERNOD RICARD ESPAÑA",
+      "title": "Iberia Integrated Business Planning & Demand Lead",
+      "company": "Diageo",
       "location": "Madrid",
-      "created": "2026-12-25T00:00:00.0000000",
-      "description": "&nbsp;...Pernod Ricard España busca un profesional de planificación de la demanda para desarrollar, implementar y controlar la política de previsiones comerciales. Liderarás el proceso de forecast, colaborarás con Comerc…",
-      "url": "https://es.jooble.org/jdp/7455498264825820885",
+      "created": "2026-12-29T00:00:00.0000000",
+      "description": "&nbsp;...seeking an IBP Lead for Iberia, based in Madrid, to own the market’s Integrated Business Planning process and lead its monthly cycle. You will lead and develop a three-person Demand Planning organization, streng…",
+      "url": "https://es.jooble.org/jdp/8562574834866797774",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -172,7 +172,7 @@
       "title": "Supply Chain Transformation Manager",
       "company": "E484 Sulzer Pumps Spain S.A.",
       "location": "Madrid",
-      "created": "2026-12-24T00:00:00.0000000",
+      "created": "2026-12-29T00:00:00.0000000",
       "description": "&nbsp;...sustainable society. \r\n About the role \r\n We are looking for a Supply Chain Transformation Manager to join our global Supply Chain team within Sulzer...&nbsp;&nbsp;...business value: Support initiatives that imp…",
       "url": "https://es.jooble.org/jdp/1758493339128068713",
       "salaryMin": null,
@@ -185,7 +185,7 @@
       "title": "Supply Chain & Quality Manager- Empennage",
       "company": "2916 Airbus Operations SL",
       "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-12-24T00:00:00.0000000",
+      "created": "2026-12-29T00:00:00.0000000",
       "description": "&nbsp;...Job Description \r\n An opportunity for a Supply Chain & Supplier Quality Manager has arisen within Airbus Operations, Getafe. The selected candidate will join the Supplier Management & Quality Team, acting as the…",
       "url": "https://es.jooble.org/jdp/-2649623077875679801",
       "salaryMin": null,
@@ -221,12 +221,25 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "IT Product Manager (SAP) _ Compras&Supply Chain",
-      "company": "Obramat",
-      "location": "Leganés, Comunidad de Madrid",
-      "created": "2026-12-28T00:00:00.0000000",
-      "description": " OBRAMAT  es la empresa de referencia de distribución de Materiales en el mercado de la Reforma y Construcción integrada en GRUPO ADEO, primer grupo en el ranking europeo en distribución especializada en el acondicionami…",
-      "url": "https://es.jooble.org/jdp/-4134351003503695491",
+      "title": "Supply Chain Optimization Manager",
+      "company": "CHEP Espana SA",
+      "location": "Madrid",
+      "created": "2026-11-19T00:00:00.0000000",
+      "description": "&nbsp;...leadership, leveraging data insights to drive business growth, enhance decision-making, and support long-term success. \r\n\r\n\r\n Supply Chain Optimization Manager \r\n Location: Flexible across Europe \r\n Type: Full-t…",
+      "url": "https://es.jooble.org/jdp/7886512897022195083",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 3,
+      "catName": "Responsable de Logística",
+      "fuente": "Adzuna",
+      "title": "Operaciones y Logística",
+      "company": "Pilatus Kulm SL",
+      "location": "Madrid",
+      "created": "2026-12-28T22:02:31Z",
+      "description": "Madrid · Jornada completa · Modelo híbrido Responsable de Operaciones y Logística | Moda & Accesorios Madrid · Jornada completa · Modelo híbrido ¿Qué ofrecemos? Salario de 26.000 a 30.000 € brutos anuales  variable , seg…",
+      "url": "https://www.adzuna.es/details/6023805975?utm_medium=api&utm_source=3c972d9b",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -374,6 +387,19 @@
       "salaryMax": null
     },
     {
+      "cat": 7,
+      "catName": "Responsable de Compras",
+      "fuente": "Jooble",
+      "title": "Responsable de Compras - Control Proyecto",
+      "company": "Acciona Construcción Iberia S.A",
+      "location": "Madrid",
+      "created": "2026-11-25T00:00:00.0000000",
+      "description": "&nbsp;...soluciones para lograr un futuro sostenible. \r\n ACCIONA, en su linea de Negocio de Construcción, precisa la incorporación de un/una Responsable de Compras - Control Proyecto en Madrid. \r\n Descripción del puesto …",
+      "url": "https://es.jooble.org/jdp/-2111538989822537793",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
       "cat": 14,
       "catName": "Inventory Planning Specialist",
       "fuente": "Jooble",
@@ -383,6 +409,19 @@
       "created": "2026-12-27T00:00:00.0000000",
       "description": "&nbsp;.... \r\n Manage supplier performance and supply risks. \r\n Optimize inventory levels.Build and maintain short-term production schedules. \r\n Create...&nbsp;&nbsp;...Manufacturing Tres Cantos (BMTC), we are looking for…",
       "url": "https://es.jooble.org/jdp/-7414631053574139150",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 14,
+      "catName": "Inventory Planning Specialist",
+      "fuente": "Jooble",
+      "title": "Sr. Supply Planner, Inventory",
+      "company": "Nextpower",
+      "location": "Madrid",
+      "created": "2026-12-28T00:00:00.0000000",
+      "description": "&nbsp;...Madrid (Spain) Role Summary The Sr. Supply Planner, Inventory is responsible for designing, implementing, and governing Nextpower’s enterprise inventory planning framework across EMEA. This role leads inventory …",
+      "url": "https://es.jooble.org/jdp/9210202944631976060",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -442,19 +481,6 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
-      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
-      "company": "BYD Europe",
-      "location": "Madrid",
-      "created": "2026-12-25T00:00:00.0000000",
-      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
-      "url": "https://es.jooble.org/jdp/6954946328867235333",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
-      "fuente": "Jooble",
       "title": "Aerospace Supply Chain & Supplier Performance Specialist",
       "company": "Airbus",
       "location": "Getafe, Comunidad de Madrid",
@@ -468,12 +494,38 @@
       "cat": 23,
       "catName": "Supply Chain Specialist",
       "fuente": "Jooble",
+      "title": "Mandarin-Speaking EV Supply Chain & Order Planning Specialist",
+      "company": "BYD Europe",
+      "location": "Madrid",
+      "created": "2026-12-25T00:00:00.0000000",
+      "description": " BYD Iberia is seeking a professional to support order planning and fulfillment for its mobility business. The role coordinates dealer orders, demand, production capacity and deliveries, while keeping sales, logistics pa…",
+      "url": "https://es.jooble.org/jdp/6954946328867235333",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
       "title": "D&A Supply Chain Data & Planning Specialist",
       "company": "ALK-Abelló A/S",
       "location": "Madrid",
       "created": "2026-12-27T00:00:00.0000000",
       "description": "&nbsp;...ALK-Abelló A/S is seeking a D&A Process Specialist – Supply Chain Data & Planning to join Global IT, based in Madrid. You will design and support planning data products in SAP Datasphere and enable data flows fr…",
       "url": "https://es.jooble.org/jdp/-4206520652454925922",
+      "salaryMin": null,
+      "salaryMax": null
+    },
+    {
+      "cat": 23,
+      "catName": "Supply Chain Specialist",
+      "fuente": "Jooble",
+      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
+      "company": "ALK-Abelló, A/S",
+      "location": "Madrid",
+      "created": "2026-12-26T00:00:00.0000000",
+      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
+      "url": "https://es.jooble.org/jdp/7852296614025497707",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -504,15 +556,15 @@
       "salaryMax": null
     },
     {
-      "cat": 23,
-      "catName": "Supply Chain Specialist",
+      "cat": 24,
+      "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Supply Chain Data & Planning Specialist - SAP/Kinaxis",
-      "company": "ALK-Abelló, A/S",
+      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
+      "company": "Resource Group",
       "location": "Madrid",
-      "created": "2026-12-26T00:00:00.0000000",
-      "description": "&nbsp;...ALK-Abelló, A/S is looking for a D&A Process Specialist in Madrid to join their Data & Analytics team. This role focuses on building and supporting the data foundation for Product Supply Planning using SAP techn…",
-      "url": "https://es.jooble.org/jdp/7852296614025497707",
+      "created": "2026-12-26T14:58:56.4000000",
+      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
+      "url": "https://es.jooble.org/jdp/6127996859449592387",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -528,19 +580,6 @@
       "url": "https://es.jooble.org/jdp/5725582524681573540",
       "salaryMin": null,
       "salaryMax": null
-    },
-    {
-      "cat": 24,
-      "catName": "Especialista Supply Chain",
-      "fuente": "Jooble",
-      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
-      "company": "Resource Group",
-      "location": "Madrid",
-      "created": "2026-12-26T14:58:56.4000000",
-      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
-      "url": "https://es.jooble.org/jdp/6127996859449592387",
-      "salaryMin": null,
-      "salaryMax": null
     }
   ],
   "debug": [
@@ -550,7 +589,7 @@
       "what": "demand planning",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 6,
+      "count": 4,
       "returned": 0
     },
     {
@@ -559,7 +598,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3002,
+      "count": 2978,
       "crudos": 30,
       "returned": 6
     },
@@ -578,7 +617,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 218,
+      "count": 208,
       "crudos": 30,
       "returned": 6
     },
@@ -589,7 +628,7 @@
       "fuente": "Adzuna",
       "status": 200,
       "count": 5,
-      "returned": 1
+      "returned": 2
     },
     {
       "id": 3,
@@ -597,7 +636,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1130,
+      "count": 1141,
       "crudos": 30,
       "returned": 6
     },
@@ -616,7 +655,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 218,
+      "count": 208,
       "crudos": 30,
       "returned": 0
     },
@@ -635,9 +674,9 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 218,
+      "count": 208,
       "crudos": 30,
-      "returned": 5
+      "returned": 6
     },
     {
       "id": 14,
@@ -656,7 +695,7 @@
       "status": 200,
       "count": 171,
       "crudos": 30,
-      "returned": 2
+      "returned": 3
     },
     {
       "id": 20,
@@ -692,7 +731,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 212,
+      "count": 202,
       "crudos": 30,
       "returned": 3
     },
@@ -730,7 +769,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 179,
+      "count": 172,
       "crudos": 30,
       "returned": 6
     },
@@ -749,7 +788,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 860,
+      "count": 936,
       "crudos": 30,
       "returned": 2
     }
