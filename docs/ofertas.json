@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T19:38:52.532Z",
+  "actualizado": "2026-12-29T23:01:49.718Z",
   "totalOfertas": 42,
   "categorias": [
     {
@@ -182,12 +182,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Supply Chain Transformation Manager",
-      "company": "E484 Sulzer Pumps Spain S.A.",
-      "location": "Madrid",
+      "title": "Supply Chain & Quality Manager- Empennage",
+      "company": "2916 Airbus Operations SL",
+      "location": "Getafe, Comunidad de Madrid",
       "created": "2026-12-29T00:00:00.0000000",
-      "description": "&nbsp;...sustainable society. \r\n About the role \r\n We are looking for a Supply Chain Transformation Manager to join our global Supply Chain team within Sulzer...&nbsp;&nbsp;...business value: Support initiatives that imp…",
-      "url": "https://es.jooble.org/jdp/1758493339128068713",
+      "description": "&nbsp;...Job Description \r\n An opportunity for a Supply Chain & Supplier Quality Manager has arisen within Airbus Operations, Getafe. The selected candidate will join the Supplier Management & Quality Team, acting as the…",
+      "url": "https://es.jooble.org/jdp/-2649623077875679801",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -195,12 +195,12 @@
       "cat": 2,
       "catName": "Supply Chain Manager",
       "fuente": "Jooble",
-      "title": "Supply Chain & Quality Manager- Empennage",
-      "company": "2916 Airbus Operations SL",
-      "location": "Getafe, Comunidad de Madrid",
+      "title": "Supply Chain Transformation Manager",
+      "company": "E484 Sulzer Pumps Spain S.A.",
+      "location": "Madrid",
       "created": "2026-12-29T00:00:00.0000000",
-      "description": "&nbsp;...Job Description \r\n An opportunity for a Supply Chain & Supplier Quality Manager has arisen within Airbus Operations, Getafe. The selected candidate will join the Supplier Management & Quality Team, acting as the…",
-      "url": "https://es.jooble.org/jdp/-2649623077875679801",
+      "description": "&nbsp;...sustainable society. \r\n About the role \r\n We are looking for a Supply Chain Transformation Manager to join our global Supply Chain team within Sulzer...&nbsp;&nbsp;...business value: Support initiatives that imp…",
+      "url": "https://es.jooble.org/jdp/1758493339128068713",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -572,12 +572,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
-      "company": "Resource Group",
-      "location": "Madrid",
-      "created": "2026-12-26T14:58:56.4000000",
-      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
-      "url": "https://es.jooble.org/jdp/6127996859449592387",
+      "title": "Especialista en Excelencia Operativa y Supply Chain Alimentario",
+      "company": "Eurest",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2026-12-25T14:59:55.6300000",
+      "description": "&nbsp;...Compass Group España busca un/a Gestor/a de Mejora Continua Supply Chain para su departamento logístico. Se requiere formación relacionada con logística, al menos dos años de experiencia en plataformas alimentar…",
+      "url": "https://es.jooble.org/jdp/5725582524681573540",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -585,12 +585,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Excelencia Operativa y Supply Chain Alimentario",
-      "company": "Eurest",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2026-12-25T14:59:55.6300000",
-      "description": "&nbsp;...Compass Group España busca un/a Gestor/a de Mejora Continua Supply Chain para su departamento logístico. Se requiere formación relacionada con logística, al menos dos años de experiencia en plataformas alimentar…",
-      "url": "https://es.jooble.org/jdp/5725582524681573540",
+      "title": "Especialista en Compras Aeronáuticas | Supply Chain Internacional",
+      "company": "Resource Group",
+      "location": "Madrid",
+      "created": "2026-12-26T14:58:56.4000000",
+      "description": "&nbsp;...Resource Group busca un/a Técnico/a de Compras de Material Aeronáutico para incorporarse al departamento de Supply Chain de uno de sus principales clientes en Madrid. La función abarca el ciclo de compra, desde …",
+      "url": "https://es.jooble.org/jdp/6127996859449592387",
       "salaryMin": null,
       "salaryMax": null
     }
@@ -611,7 +611,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3233,
+      "count": 3178,
       "crudos": 30,
       "returned": 6
     },
@@ -649,7 +649,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1155,
+      "count": 1127,
       "crudos": 30,
       "returned": 6
     },
@@ -658,9 +658,9 @@
       "name": "Supply Chain Coordinator",
       "what": "supply chain coordinator",
       "fuente": "Adzuna",
-      "status": 200,
+      "status": 503,
       "count": 0,
-      "returned": 0
+      "error": "<!DOCTYPE html>\n<html>\n<!-- This file is managed by Chef -->\n    <head>\n        <meta charset=\"UTF-8\">\n        <title>Uh oh, something isn't right</title>\n        <meta name=\"HandheldFriendly\" content"
     },
     {
       "id": 5,
@@ -706,7 +706,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 176,
+      "count": 169,
       "crudos": 30,
       "returned": 3
     },
@@ -725,7 +725,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 252,
+      "count": 249,
       "crudos": 30,
       "returned": 1
     },
@@ -763,7 +763,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 176,
+      "count": 169,
       "crudos": 30,
       "returned": 1
     },
