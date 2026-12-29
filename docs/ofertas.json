@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T14:50:26.145Z",
-  "totalOfertas": 41,
+  "actualizado": "2026-12-29T19:38:52.532Z",
+  "totalOfertas": 42,
   "categorias": [
     {
       "id": 1,
@@ -125,6 +125,19 @@
       "url": "https://es.jooble.org/jdp/5797759724419473809",
       "salaryMin": null,
       "salaryMax": null
+    },
+    {
+      "cat": 2,
+      "catName": "Supply Chain Manager",
+      "fuente": "Adzuna",
+      "title": "Senior Manager Supply Chain/Industrial Equipment",
+      "company": "Accenture España",
+      "location": "Madrid",
+      "created": "2026-12-29T17:12:12Z",
+      "description": "Accenture es una empresa de reinvención empresarial y tecnológica. Nuestra ambición es ser el socio de referencia de nuestros clientes en sus procesos de reinvención, liderar la adopción segura y generalizada de la intel…",
+      "url": "https://www.adzuna.es/details/6024582720?utm_medium=api&utm_source=3c972d9b",
+      "salaryMin": 816,
+      "salaryMax": 1248
     },
     {
       "cat": 2,
@@ -598,7 +611,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 2978,
+      "count": 3233,
       "crudos": 30,
       "returned": 6
     },
@@ -608,8 +621,8 @@
       "what": "supply chain manager",
       "fuente": "Adzuna",
       "status": 200,
-      "count": 3,
-      "returned": 2
+      "count": 4,
+      "returned": 3
     },
     {
       "id": 2,
@@ -617,7 +630,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 208,
+      "count": 218,
       "crudos": 30,
       "returned": 6
     },
@@ -636,7 +649,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1141,
+      "count": 1155,
       "crudos": 30,
       "returned": 6
     },
@@ -655,7 +668,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 208,
+      "count": 218,
       "crudos": 30,
       "returned": 0
     },
@@ -674,7 +687,7 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 208,
+      "count": 218,
       "crudos": 30,
       "returned": 6
     },
@@ -693,7 +706,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 171,
+      "count": 176,
       "crudos": 30,
       "returned": 3
     },
@@ -712,7 +725,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 242,
+      "count": 252,
       "crudos": 30,
       "returned": 1
     },
@@ -731,7 +744,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 202,
+      "count": 216,
       "crudos": 30,
       "returned": 3
     },
@@ -750,7 +763,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 171,
+      "count": 176,
       "crudos": 30,
       "returned": 1
     },
@@ -769,7 +782,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 172,
+      "count": 183,
       "crudos": 30,
       "returned": 6
     },
@@ -788,7 +801,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 936,
+      "count": 1034,
       "crudos": 30,
       "returned": 2
     }
