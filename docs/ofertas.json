@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:13:14.206Z",
+  "actualizado": "2026-12-31T19:32:44.064Z",
   "totalOfertas": 41,
   "categorias": [
     {
@@ -104,12 +104,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Sr. Supply Planner, Inventory",
-      "company": "Nextracker Spain, S.L.",
+      "title": "Strategic Forecasting & Capacity Planner",
+      "company": "N26 Inc.",
       "location": "Madrid",
       "created": "2026-12-30T00:00:00.0000000",
-      "description": "&nbsp;...Supply Chain Reports to: Sr. Manager, Supply Planning – Supply Chain Location: Madrid (Spain)...&nbsp;&nbsp;...stock, and reorder models, incorporating demand variability, lead times, service-level...&nbsp;&nbsp…",
-      "url": "https://es.jooble.org/jdp/5797759724419473809",
+      "description": "&nbsp;...in Madrid is seeking a Forecasting Analyst to join the WFM team. \r\n You will produce high‑quality demand forecasts for multiple workstreams to support capacity planning, budget forecasting and shift scheduling f…",
+      "url": "https://es.jooble.org/jdp/-7962998611939888985",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -117,12 +117,12 @@
       "cat": 1,
       "catName": "Demand Planning Manager",
       "fuente": "Jooble",
-      "title": "Strategic Forecasting & Capacity Planner",
-      "company": "N26 Inc.",
+      "title": "Sr. Supply Planner, Inventory",
+      "company": "Nextracker Spain, S.L.",
       "location": "Madrid",
       "created": "2026-12-30T00:00:00.0000000",
-      "description": "&nbsp;...in Madrid is seeking a Forecasting Analyst to join the WFM team. \r\n You will produce high‑quality demand forecasts for multiple workstreams to support capacity planning, budget forecasting and shift scheduling f…",
-      "url": "https://es.jooble.org/jdp/-7962998611939888985",
+      "description": "&nbsp;...Supply Chain Reports to: Sr. Manager, Supply Planning – Supply Chain Location: Madrid (Spain)...&nbsp;&nbsp;...stock, and reorder models, incorporating demand variability, lead times, service-level...&nbsp;&nbsp…",
+      "url": "https://es.jooble.org/jdp/5797759724419473809",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -378,7 +378,7 @@
       "catName": "Inventory Planning Specialist",
       "fuente": "Jooble",
       "title": "MRP Planner",
-      "company": "Beiersdorf Group",
+      "company": "Beiersdorf Manufacturing Tres Cantos, S.L.",
       "location": "Tres Cantos, Comunidad de Madrid",
       "created": "2026-12-27T00:00:00.0000000",
       "description": "&nbsp;.... \r\n Manage supplier performance and supply risks. \r\n Optimize inventory levels.Build and maintain short-term production schedules. \r\n Create...&nbsp;&nbsp;...Manufacturing Tres Cantos (BMTC), we are looking for…",
@@ -559,12 +559,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Procesos y Proyectos - Supply Chain",
+      "title": "Especialista en Proyectos de Supply Chain e Innovación",
       "company": "MediaMarktSaturn Retail Group",
       "location": "Pinto, Comunidad de Madrid",
-      "created": "2026-12-30T14:59:17.9530000",
-      "description": "&nbsp;...Tus tareas \r\n\r\n Buscamos incorporar a un/a  Especialista de Procesos y Proyectos de Supply Chain  para coordinar las distintas iniciativas estratégicas y operativas del área para nuestra sede de  Pinto (Madrid) …",
-      "url": "https://es.jooble.org/jdp/5624436876834067279",
+      "created": "2026-12-30T14:59:22.7500000",
+      "description": "&nbsp;...MediaMarkt busca un/a Especialista de Procesos y Proyectos de Supply Chain para su sede de Pinto (Madrid). La persona coordinará iniciativas estratégicas y operativas de principio a fin, trabajando con Operacion…",
+      "url": "https://es.jooble.org/jdp/-930381818830934186",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -572,12 +572,12 @@
       "cat": 24,
       "catName": "Especialista Supply Chain",
       "fuente": "Jooble",
-      "title": "Especialista en Proyectos de Supply Chain e Innovación",
+      "title": "Especialista en Procesos y Proyectos - Supply Chain",
       "company": "MediaMarktSaturn Retail Group",
       "location": "Pinto, Comunidad de Madrid",
-      "created": "2026-12-30T14:59:22.7500000",
-      "description": "&nbsp;...MediaMarkt busca un/a Especialista de Procesos y Proyectos de Supply Chain para su sede de Pinto (Madrid). La persona coordinará iniciativas estratégicas y operativas de principio a fin, trabajando con Operacion…",
-      "url": "https://es.jooble.org/jdp/-930381818830934186",
+      "created": "2026-12-30T14:59:17.9530000",
+      "description": "&nbsp;...Tus tareas \r\n\r\n Buscamos incorporar a un/a  Especialista de Procesos y Proyectos de Supply Chain  para coordinar las distintas iniciativas estratégicas y operativas del área para nuestra sede de  Pinto (Madrid) …",
+      "url": "https://es.jooble.org/jdp/5624436876834067279",
       "salaryMin": null,
       "salaryMax": null
     }
@@ -598,7 +598,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 2922,
+      "count": 3157,
       "crudos": 30,
       "returned": 6
     },
@@ -617,7 +617,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 216,
+      "count": 224,
       "crudos": 30,
       "returned": 6
     },
@@ -636,7 +636,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1343,
+      "count": 1354,
       "crudos": 30,
       "returned": 5
     },
@@ -655,7 +655,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 216,
+      "count": 224,
       "crudos": 30,
       "returned": 0
     },
@@ -674,7 +674,7 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 216,
+      "count": 224,
       "crudos": 30,
       "returned": 5
     },
@@ -693,7 +693,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 175,
+      "count": 181,
       "crudos": 30,
       "returned": 4
     },
@@ -712,7 +712,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 264,
+      "count": 270,
       "crudos": 30,
       "returned": 1
     },
@@ -731,7 +731,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 221,
+      "count": 232,
       "crudos": 30,
       "returned": 1
     },
@@ -750,7 +750,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 175,
+      "count": 181,
       "crudos": 30,
       "returned": 1
     },
@@ -769,7 +769,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 186,
+      "count": 196,
       "crudos": 30,
       "returned": 6
     },
