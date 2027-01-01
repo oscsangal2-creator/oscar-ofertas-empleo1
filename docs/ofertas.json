@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:47:46.527Z",
+  "actualizado": "2027-01-01T19:28:44.650Z",
   "totalOfertas": 47,
   "categorias": [
     {
@@ -187,9 +187,22 @@
       "location": "Madrid",
       "created": "2026-12-29T17:12:12Z",
       "description": "Accenture es una empresa de reinvención empresarial y tecnológica. Nuestra ambición es ser el socio de referencia de nuestros clientes en sus procesos de reinvención, liderar la adopción segura y generalizada de la intel…",
-      "url": "https://www.adzuna.es/land/ad/6024582720?se=coMrSPIF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=3c972d9b&v=89E6FD5DD6BA9D6DF84A3B375C803866A2FC822D",
+      "url": "https://www.adzuna.es/land/ad/6024582720?se=LCgoiRkG8hGQ1-JVlq4t_w&utm_medium=api&utm_source=3c972d9b&v=89E6FD5DD6BA9D6DF84A3B375C803866A2FC822D",
       "salaryMin": 816,
       "salaryMax": 1248
+    },
+    {
+      "cat": 2,
+      "catName": "Supply Chain Manager",
+      "fuente": "Jooble",
+      "title": "SCQM - Supply Chain and Quality Manager - Aerostructures Doors",
+      "company": "Airbus SE",
+      "location": "Getafe, Comunidad de Madrid",
+      "created": "2027-01-01T00:00:00.0000000",
+      "description": "&nbsp;...Introduction \r\n Job Description: Introduction An opportunity for a Supply Chain and Quality Manager has arisen within Airbus Operations, Getafe (Madrid)....&nbsp;&nbsp;...team. The department is in charge of dri…",
+      "url": "https://es.jooble.org/jdp/-5948492467239866274",
+      "salaryMin": null,
+      "salaryMax": null
     },
     {
       "cat": 2,
@@ -214,19 +227,6 @@
       "created": "2026-12-29T00:00:00.0000000",
       "description": "&nbsp;...Job Description \r\n An opportunity for a Supply Chain & Supplier Quality Manager has arisen within Airbus Operations, Getafe. The selected candidate will join the Supplier Management & Quality Team, acting as the…",
       "url": "https://es.jooble.org/jdp/-2649623077875679801",
-      "salaryMin": null,
-      "salaryMax": null
-    },
-    {
-      "cat": 2,
-      "catName": "Supply Chain Manager",
-      "fuente": "Jooble",
-      "title": "SCQM - Supply Chain and Quality Manager - Aerostructures Doors",
-      "company": "Airbus SE",
-      "location": "Getafe, Comunidad de Madrid",
-      "created": "2027-01-01T00:00:00.0000000",
-      "description": "&nbsp;...Introduction \r\n Job Description: Introduction An opportunity for a Supply Chain and Quality Manager has arisen within Airbus Operations, Getafe (Madrid)....&nbsp;&nbsp;...team. The department is in charge of dri…",
-      "url": "https://es.jooble.org/jdp/-5948492467239866274",
       "salaryMin": null,
       "salaryMax": null
     },
@@ -676,7 +676,7 @@
       "what": "demand planning",
       "fuente": "Jooble",
       "status": 200,
-      "count": 3232,
+      "count": 3178,
       "crudos": 30,
       "returned": 6
     },
@@ -695,7 +695,7 @@
       "what": "supply chain manager",
       "fuente": "Jooble",
       "status": 200,
-      "count": 227,
+      "count": 215,
       "crudos": 30,
       "returned": 6
     },
@@ -714,7 +714,7 @@
       "what": "responsable logistica",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1316,
+      "count": 1307,
       "crudos": 30,
       "returned": 5
     },
@@ -733,7 +733,7 @@
       "what": "supply chain coordinator",
       "fuente": "Jooble",
       "status": 200,
-      "count": 227,
+      "count": 215,
       "crudos": 30,
       "returned": 0
     },
@@ -752,7 +752,7 @@
       "what": "responsable compras",
       "fuente": "Jooble",
       "status": 200,
-      "count": 227,
+      "count": 215,
       "crudos": 30,
       "returned": 5
     },
@@ -771,7 +771,7 @@
       "what": "inventory planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 174,
+      "count": 171,
       "crudos": 30,
       "returned": 4
     },
@@ -790,7 +790,7 @@
       "what": "data analyst supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 267,
+      "count": 260,
       "crudos": 30,
       "returned": 1
     },
@@ -809,7 +809,7 @@
       "what": "demand planner",
       "fuente": "Jooble",
       "status": 200,
-      "count": 221,
+      "count": 211,
       "crudos": 30,
       "returned": 1
     },
@@ -828,7 +828,7 @@
       "what": "planificador de demanda",
       "fuente": "Jooble",
       "status": 200,
-      "count": 174,
+      "count": 171,
       "crudos": 30,
       "returned": 1
     },
@@ -847,7 +847,7 @@
       "what": "supply chain specialist",
       "fuente": "Jooble",
       "status": 200,
-      "count": 197,
+      "count": 188,
       "crudos": 30,
       "returned": 6
     },
@@ -866,7 +866,7 @@
       "what": "especialista supply chain",
       "fuente": "Jooble",
       "status": 200,
-      "count": 1097,
+      "count": 1072,
       "crudos": 30,
       "returned": 5
     }
